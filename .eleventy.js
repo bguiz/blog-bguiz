@@ -79,7 +79,10 @@ module.exports = function(config) {
     'node_modules/reveal.js/lib': '3rd-party/revealjs/lib',
   });
   config.addPassthroughCopy({
-    'node_modules/reveal.js/plugin': '3rd-party/revealjs/plugin',
+    'node_modules/reveal.js/plugin/markdown': '3rd-party/revealjs/plugin/markdown',
+    'node_modules/reveal.js/plugin/highlight': '3rd-party/revealjs/plugin/highlight',
+    'node_modules/reveal.js/plugin/notes': '3rd-party/revealjs/plugin/notes',
+    'node_modules/reveal.js/plugin/zoom-js': '3rd-party/revealjs/plugin/zoom-js',
   });
 
   const now = new Date();
@@ -125,7 +128,10 @@ module.exports = function(config) {
 
   // Plugins
   config.addPlugin(rssPlugin);
-  config.addPlugin(syntaxHighlight);
+  config.addPlugin(syntaxHighlight, {
+    alwaysWrapLineHighlights: true,
+    lineSeparator: '<br>'
+  });
 
   // Ref: https://www.11ty.dev/docs/data-deep-merge/
   // Ref: https://github.com/11ty/eleventy-upgrade-help/tree/v1.x#data-deep-merge
