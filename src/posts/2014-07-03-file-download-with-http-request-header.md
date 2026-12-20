@@ -5,6 +5,7 @@ date: '2014-07-03T01:01+11:00'
 originalUrl: http://blog.bguiz.com/post/90559955303/file-download-with-http-request-header
 permalink: /post/90559955303/file-download-with-http-request-header/
 tags: [javascript, html5, http, blog]
+metaDesc: "Why a plain link can’t send a token header, and how to download a file that needs one by using an AJAX request and a temporary anchor tag."
 ---
 
 <p>In a website which uses session-based authentication,

@@ -5,6 +5,7 @@ date: '2013-03-16T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/45419440319/on-leading-in-unix-file-systems
 permalink: /post/45419440319/on-leading-in-unix-file-systems/
 tags: [unix, bash]
+metaDesc: "Quotes an explanation of why UNIX files starting with a dot are hidden: a small shortcut that grew into a lasting convention in file systems and shells."
 ---
 
 <p><a class="tumblr_blog" href="http://slashnull.tumblr.com/post/45268381268/cjbrowne-kr-studios-why-do-some-files-have-a" target="_blank">slashnull</a>:</p>

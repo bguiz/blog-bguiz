@@ -3,6 +3,7 @@ title: JSON merge in PostgreSql
 date: '2017-06-19T21:11+11:00'
 tags: [postgres, sql, json, document]
 socialImage: /images/posts/json-merge-postgresql.png
+metaDesc: "How to merge JSON values in PostgreSQL using the jsonb type and its built-in functions and operators, alongside its relational ACID features."
 ---
 
 PostgreSql is a relational database

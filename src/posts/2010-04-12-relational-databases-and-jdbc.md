@@ -5,6 +5,7 @@ date: '2010-04-12T01:26+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/12/relational-databases-and-jdbc/
 permalink: /2010/04/12/relational-databases-and-jdbc/
 tags: [code, coursework, database, java, learn]
+metaDesc: "How to connect a Java program to a relational database with JDBC, covering the JDBC API, basic SQL and object-relational mapping, with a code example."
 ---
 
 <p>How to connect to a relational database from a Java program using Java Database Connectivity (JDBC); the JDBC API; some basic SQL; Object-Relational Mapping -all put together with a code example</p>
@@ -117,18 +118,20 @@ searchAllProperties() throws SQLException
             ps.setString(2, property.getAddress());
             ps.setDouble(3, property.getPrice());
 
-            int affectedRows = ps.executeUpdate();
-            if (affectedRows != 1) {
-                System.err.println(&quot;Failed to update: Number of affected rows = &quot; + affectedRows);
-            }
-        } finally {
-            if (ps != null) {
-                ps.close();
-            }
-            if (dbCon != null) {
-                dbCon.close();
-            }
+```java
+        int affectedRows = ps.executeUpdate();
+        if (affectedRows != 1) {
+            System.err.println(&quot;Failed to update: Number of affected rows = &quot; + affectedRows);
         }
+    } finally {
+        if (ps != null) {
+            ps.close();
+        }
+        if (dbCon != null) {
+            dbCon.close();
+        }
+    }
+```
 </pre>
 <p>After obtaining a Connection, we can prepare a PreparedStatement. The Connection#prepareStatment(String) method take one argument, which is an SQL query, with the actual values omitted and their places marked with questions marks (&#8220;?&#8221;). After this, we prepare this statement by substituting the values in place of the question marks, using the PreparedStatement#setX(int, X) method. There are a couple of gotchas to be aware of when doing this:</p>
 <ul>
@@ -149,24 +152,26 @@ searchAllProperties() throws SQLException
             ps = dbCon.prepareStatement(&quot;SELECT * FROM property&quot;);
             List&lt;Property&gt; pptys = new ArrayList&lt;Property&gt;();
 
-            ResultSet rs = ps.executeQuery();
-            while (rs.next()) {
-                String id = rs.getString(&quot;PROPERTY_ID&quot;);
-                String address = rs.getString(&quot;ADDRESS&quot;);
-                double price = rs.getDouble(&quot;PRICE&quot;);
-                Property ppty = new Property(id, address, price);
-                pptys.add(ppty);
-            }
-            return pptys;
-        } finally {
-            if (ps != null) {
-                ps.close();
-            }
-            if (dbCon != null) {
-                dbCon.close();
-            }
+```java
+        ResultSet rs = ps.executeQuery();
+        while (rs.next()) {
+            String id = rs.getString(&quot;PROPERTY_ID&quot;);
+            String address = rs.getString(&quot;ADDRESS&quot;);
+            double price = rs.getDouble(&quot;PRICE&quot;);
+            Property ppty = new Property(id, address, price);
+            pptys.add(ppty);
+        }
+        return pptys;
+    } finally {
+        if (ps != null) {
+            ps.close();
+        }
+        if (dbCon != null) {
+            dbCon.close();
         }
     }
+}
+```
 </pre>
 <p>Unlike PreparedStatement#executeUpdate(), which returns an integer, PreparedStatement#executeQuery() returns a ResultSet object. The ResultSet object can be used/ manipulated in a manner similar to an iterator (although it technically is not an iterator). Use ResultSet#next() to go to the next row, and ResultSet#getX(String) to get the value of an attribute in the named column for the current row.</p>
 <p>We can observe the opposite direction of the ORM by comparing this from the Create method:</p>

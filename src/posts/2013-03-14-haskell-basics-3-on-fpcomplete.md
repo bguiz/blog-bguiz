@@ -5,6 +5,7 @@ date: '2013-03-14T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/45267918506/haskell-basics-3-on-fpcomplete
 permalink: /post/45267918506/haskell-basics-3-on-fpcomplete/
 tags: [haskell, beginner, tutorial, functional programming, markdown]
+metaDesc: "Announces lesson three of the Haskell Basics series on FP Complete, covering tuples and lists, written with School of Haskell’s markdown features."
 ---
 
 <p>The third installment in my series is now available.</p>

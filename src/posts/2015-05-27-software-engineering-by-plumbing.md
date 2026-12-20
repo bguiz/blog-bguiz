@@ -3,6 +3,7 @@ title: Software Engineering by Plumbing
 date: '2015-05-27T18:20+11:00'
 comments: true
 tags: [engineering, open source, rant]
+metaDesc: "A reflection on software engineering as plumbing code together, and ways to find more creative work by solving new problems or easing the plumbing."
 ---
 
 When learning how to code for the first time,

@@ -5,6 +5,7 @@ date: '2013-03-04T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/44454298919/on-online-programming-tests
 permalink: /post/44454298919/on-online-programming-tests/
 tags: [programming, test]
+metaDesc: "A quoted critique of online programming tests like Codility, which measure automatically testable skills rather than real-world abilities employers need."
 ---
 
 <p>Well put.</p>

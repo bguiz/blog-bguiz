@@ -3,6 +3,7 @@ title: The Caffeinated Jester
 date: '2017-05-04T22:47+11:00'
 tags: [javascript, jest, test, mock]
 socialImage: /images/posts/caffeinated-jester.jpeg
+metaDesc: "Lessons from migrating a large NodeJs API test suite from mocha, chai and sinon to Jest, covering async tests, mocks, timers and watch mode."
 ---
 
 ## The Caffeinated Jester

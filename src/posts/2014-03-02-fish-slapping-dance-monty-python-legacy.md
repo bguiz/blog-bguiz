@@ -5,6 +5,7 @@ date: '2014-03-02T06:00+11:00'
 originalUrl: http://blog.bguiz.com/post/78296545254/fish-slapping-dance-monty-python-legacy
 permalink: /post/78296545254/fish-slapping-dance-monty-python-legacy/
 tags: [monty python, lol, meme]
+metaDesc: "A short post tracing the Monty Python fish slapping dance from its early 1970s Flying Circus sketch to its life as an internet meme."
 ---
 
 <p>It begins with this clip, aired on television, in the early 70s</p>

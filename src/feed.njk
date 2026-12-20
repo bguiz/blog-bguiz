@@ -8,7 +8,7 @@ permalink: '/feed.xml'
   <link href="{{ site.url }}{{ permalink }}" rel="self"/>
   <link href="{{ site.url }}/"/>
   <updated>{{ collections.posts | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
-  <id>{{ site.url }}</id>
+  <id>{{ site.feedIdBase }}</id>
   <author>
   <name>{{ site.authorName }}</name>
   <email>{{ site.authorEmail }}</email>
@@ -19,7 +19,7 @@ permalink: '/feed.xml'
     <title>{{ post.data.title }}</title>
     <link href="{{ absolutePostUrl }}"/>
     <updated>{{ post.date | dateToRfc3339 }}</updated>
-    <id>{{ absolutePostUrl }}</id>
+    <id>{{ site.feedIdBase }}{{ post.url | url }}</id>
     <content type="html"><![CDATA[
       {{ post.templateContent | safe }}
     ]]></content>

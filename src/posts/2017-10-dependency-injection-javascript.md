@@ -3,6 +3,7 @@ title: Dependency injection in Javascript
 date: '2017-10-30T22:03+11:00'
 tags: [javascript, dependency injection]
 socialImage: /images/posts/dependency-injection-in-javascript.png
+metaDesc: "A walk through one implementation of dependency injection in Javascript with code examples, followed by a discussion of the pattern itself."
 ---
 
 Dependency injection is a software engineering concept/pattern,

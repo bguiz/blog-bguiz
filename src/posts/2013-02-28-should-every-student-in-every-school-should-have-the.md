@@ -5,6 +5,7 @@ date: '2013-02-28T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/44140392487/should-every-student-in-every-school-should-have-the
 permalink: /post/44140392487/should-every-student-in-every-school-should-have-the/
 tags: [education, code, school, petition, programming]
+metaDesc: "An argument that every school student should have the chance to learn to code, citing Code.org’s video and its petition to widen access to programming."
 ---
 
 <p><img alt="code.org" src="http://www.code.org/sites/all/themes/codedotorg/logo.png"/></p>

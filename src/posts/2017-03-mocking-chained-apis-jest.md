@@ -3,6 +3,7 @@ title: Mocking Chained APIs in Jest
 date: '2017-03-31T00:02+11:00'
 tags: [javascript, jest, test, mock]
 socialImage: /images/posts/mocking-chained-apis-jest.jpeg
+metaDesc: "How to mock chained API calls in Jest, the all-batteries-included test runner, compared with a mocha, chai and sinon setup."
 ---
 
 `jest` is a test runner that has all batteries included.

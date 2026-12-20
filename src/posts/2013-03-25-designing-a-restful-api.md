@@ -5,6 +5,7 @@ date: '2013-03-25T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/46160521245/designing-a-restful-api
 permalink: /post/46160521245/designing-a-restful-api/
 tags: [rest, api, architecture, blog]
+metaDesc: "Summarises the devo.ps article on designing a RESTful API that doesn’t suck, including designing for developers first and using HTTP verbs properly."
 ---
 
 <p>This <a href="http://devo.ps/blog/2013/03/22/designing-a-restful-api-that-doesn-t-suck.html" title="Designing A RESTful API That Doesn't Suck" target="_blank">article from devo.ps</a> has gotten a bit of attention over at <a href="https://news.ycombinator.com/item?id=5422402" title="Hacker NewsDesigning a RESTful API That Doesn't Suck (devo.ps)" target="_blank">hacker news</a>.</p>

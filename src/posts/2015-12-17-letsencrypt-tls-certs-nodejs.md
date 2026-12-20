@@ -3,6 +3,7 @@ title: Let's Encrypt TLS certificates for NodeJs servers
 date: '2015-12-16T20:22+11:00'
 comments: true
 tags: [nodejs, tls]
+metaDesc: "How to get Let’s Encrypt TLS certificates for a NodeJs server over HTTPS, which takes extra steps compared with the default Apache setup."
 ---
 
 Let's Encrypt is the new certificate authority in town,

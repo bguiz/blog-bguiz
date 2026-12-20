@@ -12,7 +12,57 @@
     }
   }
 
+  &__inner {
+    gap: get-size(300) get-size(500);
+
+    @include media-query('md') {
+      flex-wrap: wrap;
+    }
+  }
+
+  &__about {
+    @include media-query('md') {
+      flex-shrink: 0;
+    }
+  }
+
+  &__aside {
+    flex: 1 1 auto;
+    min-width: 0;
+
+    @include media-query('md') {
+      max-width: 40rem;
+      margin-left: auto;
+    }
+
+    // Slightly smaller than the header so all nine links share a row beside the details
+    .nav {
+      font-size: 0.9rem;
+    }
+  }
+
   &__credit {
     text-align: center;
+  }
+}
+
+.quick-search {
+  margin-top: get-size(300);
+
+  @include media-query('md') {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  input[type='search'] {
+    width: 19rem;
+    max-width: 100%;
+    min-height: 2.75rem;
+    padding: 0 get-size(300);
+    border: 1px solid var(--color-text);
+    border-radius: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
   }
 }

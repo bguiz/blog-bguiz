@@ -7,6 +7,7 @@ description: >
   él no eschuchó nada.
   excepto su propio corazón.
   tuc-túc... tuc-túc... tuc-túc... tuc-túc...
+metaDesc: "A short Spanish-language story of someone running in fear, listening for the ghost of the wind in the trees and hearing only a heartbeat."
 ---
 
 ```text

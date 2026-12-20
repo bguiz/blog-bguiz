@@ -5,6 +5,7 @@ date: '2013-10-22T08:02+11:00'
 originalUrl: http://blog.bguiz.com/post/64709566830/backbonejs-grouped-collection-techniques-four
 permalink: /post/64709566830/backbonejs-grouped-collection-techniques-four/
 tags: [javascript, backbonejs, blog]
+metaDesc: "Four ways to keep a BackboneJs collection grouped by a model attribute for display in views, with code for each approach."
 ---
 
 <p>We start off with a standard Backbone model. Owing to my creative streak, I have decided to give it

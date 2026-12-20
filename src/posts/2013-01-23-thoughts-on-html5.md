@@ -5,6 +5,7 @@ date: '2013-01-23T12:19+11:00'
 originalUrl: http://blog.bguiz.com/post/41192062438/thoughts-on-html5
 permalink: /post/41192062438/thoughts-on-html5/
 tags: [html5, native, tech, javascript]
+metaDesc: "Thoughts on the W3C completing the HTML5 definition, how quickly browsers and mobile SDKs may adopt it, and how it compares with native app development."
 ---
 
 <p><img alt="HTML5" src="http://www.w3.org/html/logo/downloads/HTML5_Logo_256.png"/> This week saw W3C announce that they have <a href="http://www.w3.org/News/2012#entry-9667" target="_blank">completed their HTML5 definition</a>, including a <a href="http://www.w3.org/TR/2012/WD-html51-20121217/" target="_blank">draft 5.1 specification</a>.</p>

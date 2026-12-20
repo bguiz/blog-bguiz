@@ -3,6 +3,7 @@ title: NodeJs Open Source Project Stewardship
 date: '2015-03-31T20:05+11:00'
 comments: true
 tags: [oss, software, steward, maintainer, lint, test, coverage, nodejs, github, travis, jshint, jasmine, istanbul, yuidoc]
+metaDesc: "Step-by-step setup of linting, testing, coverage and documentation for a NodeJs open source project using JsHint, Jasmine, Istanbul and YUIDoc."
 ---
 
 ![JsHint, Jasmine, Istanbul, YUIdoc](../jshint-jasmine-istanbul-yuidoc.png)

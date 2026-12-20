@@ -3,6 +3,7 @@ title: Automatically publish documentation using Autodocs
 date: '2015-05-02T12:53+11:00'
 comments: true
 tags: [javascript, opensource, nodejs, publish, documentation]
+metaDesc: "Announces Autodocs, a NodeJs module that publishes a project’s documentation automatically, with install and usage instructions."
 ---
 
 I have been working on a NodeJs module quite diligently over the past couple of weeks,

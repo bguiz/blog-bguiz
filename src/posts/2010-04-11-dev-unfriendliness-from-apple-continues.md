@@ -5,6 +5,7 @@ date: '2010-04-11T11:59+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/11/dev-unfriendliness-from-apple-continues/
 permalink: /2010/04/11/dev-unfriendliness-from-apple-continues/
 tags: [apple, developer, iphone, news, sdk]
+metaDesc: "An opinion on Apple’s 2010 iPhone SDK clause limiting apps to Objective-C, C, C++ and JavaScript, and why restricting programming languages is anti-developer."
 ---
 
 <p>Read this rant by Lee Brimelow (Adobe), on why he is <a href="http://theflashblog.com/?p=1888">angry that Apple has restricted the programming languages that are available of the new iPhone SDK</a>. Now as much as I dislike Adobe&#8217;s PDF reader and flash player for being so slow and memory inefficient on Linux, I am inclined to agree with him.</p>

@@ -1,19 +1,20 @@
 <footer role="contentinfo" class="[ site-foot ] [ pad-top-700 pad-bottom-900 ]">
-  <div class="wrapper">
+  <div class="inner-wrapper">
     <div class="[ site-foot__inner ] [ md:box-flex space-between align-start ]">
       {% if site.shortDesc %}
-        <div>
+        <div class="site-foot__about">
           <article class="[ site-foot__details ] [ sf-flow measure-compact ]">
             <h2 class="font-base text-600">{{ site.name }}</h2>
             <p>{{ site.shortDesc | markdownFilter | safe }}</p>
-            {% if site.quickSearchEnabled %}
-              {% include "partials/global/quick-search.njk" %}
-            {% endif %}
           </article>
         </div>
       {% endif %}
-      <div>
+      <div class="site-foot__aside">
+        {% set navLabel = 'Footer' %}
         {% include "partials/components/nav.njk" %}
+        {% if site.quickSearchEnabled %}
+          {% include "partials/global/quick-search.njk" %}
+        {% endif %}
         <theme-toggle></theme-toggle>
       </div>
     </div>
@@ -22,6 +23,5 @@
         Powered by the <a href="https://hylia.website" rel="external">Hylia Eleventy Starter Kit v{{ pkg.version }}</a>.
       </p>
     {% endif %}
-    {% include "partials/global/code-fund.njk" %}
   </div>
 </footer>

@@ -5,6 +5,7 @@ date: '2013-10-30T08:02+11:00'
 originalUrl: http://blog.bguiz.com/post/65459787577/osdc2013-and-wds2013-back-to-back
 permalink: /post/65459787577/osdc2013-and-wds2013-back-to-back/
 tags: [tech, osdc, wds, conference, web, open source, blog]
+metaDesc: "A recap of attending OSDC 2013 in Auckland and WDS 2013 back to back, with highlights from topics ranging from GPU rendering of CSS to games."
 ---
 
 <p>Last week, I had the opportunity to attend two conferences back to back: <a href="http://osdc.org.nz/" target="_blank">Open Source Developer&#8217;s Conference 2013</a> in Auckland, and <a href="http://webdirections.org/wds13/" target="_blank">Web Directions South 2013</a> in Sydney.

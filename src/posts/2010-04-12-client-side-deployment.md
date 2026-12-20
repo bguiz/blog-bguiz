@@ -5,6 +5,7 @@ date: '2010-04-12T01:44+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/12/client-side-deployment/
 permalink: /2010/04/12/client-side-deployment/
 tags: [applets, code, coursework, java, learn]
+metaDesc: "Study notes on client-side Java deployment: how Java Web Start and JNLP deliver desktop applications over the internet, with a brief look at applets."
 ---
 
 <p>In the previous posts, on <a title="Java socket programming intro" href="/2010/04/12/java-socket-programming-intro/" target="_blank">socket programming</a> and <a title="Relational databases and JDBC" href="/2010/04/12/relational-databases-and-jdbc/" target="_blank">JDBC</a>, the focus has been on programming for the server. This post will focus on client-side programming: applets and web start &#8211; with particular focus on the latter.</p>

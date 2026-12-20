@@ -3,6 +3,7 @@ title: Upsert in PostgreSql using Knex
 date: '2017-05-17T23:06+11:00'
 tags: [postgres, sql, knex]
 socialImage: /images/posts/postgresql-upsert-knex.png
+metaDesc: "What an upsert (update or insert) is and how to perform one in PostgreSQL using Knex, given it is not a standard SQL command."
 ---
 
 What is an upsert, anyway?

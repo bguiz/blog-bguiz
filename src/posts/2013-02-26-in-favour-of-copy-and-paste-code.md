@@ -5,6 +5,7 @@ date: '2013-02-26T10:02+11:00'
 originalUrl: http://blog.bguiz.com/post/44014177101/in-favour-of-copy-and-paste-code
 permalink: /post/44014177101/in-favour-of-copy-and-paste-code/
 tags: [programming, refactor, abstract, musing]
+metaDesc: "Why copy-and-paste duplication can be a useful intermediate step in refactoring, following Eugene Wallingford’s argument that identical code is easier to abstract."
 ---
 
 <p><em>Say what?</em></p>

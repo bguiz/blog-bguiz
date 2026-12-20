@@ -5,6 +5,7 @@ date: '2014-03-17T09:02+11:00'
 originalUrl: http://blog.bguiz.com/post/79804496081/making-maven-grunt-windows-edition
 permalink: /post/79804496081/making-maven-grunt-windows-edition/
 tags: [maven, maven pluign, grunt, bower, windows, deployment, blog]
+metaDesc: "How to make Maven invoke Grunt and Bower so a single-page web app builds inside a Java backend project, comparing the available plugins, on Windows."
 ---
 
 <p>Recently, I needed to make a single-page web app that would be served by a Java backend.

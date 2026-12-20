@@ -5,6 +5,7 @@ date: '2013-09-19T12:30+11:00'
 originalUrl: http://blog.bguiz.com/post/61588582500/behaviour-driven-development-intro
 permalink: /post/61588582500/behaviour-driven-development-intro/
 tags: [test-driven development, behaviour-driven development, testing, mocking]
+metaDesc: "Introduces behaviour-driven development as writing specifications as tests before the code, and how mocking handles behaviours that depend on others."
 ---
 
 <h2>Approach</h2>

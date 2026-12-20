@@ -5,6 +5,7 @@ date: '2014-06-16T08:02+11:00'
 originalUrl: http://blog.bguiz.com/post/88894802099/broccolijs-plugin-how-to-write
 permalink: /post/88894802099/broccolijs-plugin-how-to-write/
 tags: [broccolijs, nodejs, javascript, tutorial, blog]
+metaDesc: "A walkthrough of how to write a BroccoliJs plugin, drawn from building broccoli-sprite during the author’s first week of using Broccoli."
 ---
 
 <p>Recently, I released <a href="https://github.com/bguiz/broccoli-sprite" target="_blank">broccoli-sprite</a>.

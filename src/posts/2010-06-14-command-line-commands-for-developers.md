@@ -5,6 +5,7 @@ date: '2010-06-14T04:32+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/06/14/command-line-commands-for-developers/
 permalink: /2010/06/14/command-line-commands-for-developers/
 tags: [cli, diff, linux, regex, svn]
+metaDesc: "Handy command line recipes: a Subversion diff that ignores whitespace, and a find-and-grep command to locate files containing a string recursively."
 ---
 
 <p>Picked up a couple of handy command line tricks at work this week, and frankly I wish I had done so much earlier. I thought, what better way to commit them to permanent memory than to post it here, so here they are.</p>

@@ -5,6 +5,7 @@ date: '2010-04-10T07:00+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/10/methods-for-comparing-data-mining-models/
 permalink: /2010/04/10/methods-for-comparing-data-mining-models/
 tags: [coursework, data mining, learn]
+metaDesc: "Study notes on comparing data mining models using ROC curves, the Kappa statistic, and mean squared, relative squared and absolute error metrics."
 ---
 
 <p>How do we compare the relative performance of several data mining models? Previously, we discussed some <a title="Builign data mining models" href="/2010/04/09/building-data-mining-models/" target="_blank">basic model evaluation methods and metrics</a>. Now we delve into more of them: ROC curves, Kappa statistic, mean square error, relative squared error, mean absolute error, and relative absolute error are the various metrics used, discussed below.</p>

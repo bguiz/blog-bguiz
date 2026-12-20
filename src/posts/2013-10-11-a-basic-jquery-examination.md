@@ -5,6 +5,7 @@ date: '2013-10-11T01:12+11:00'
 originalUrl: http://blog.bguiz.com/post/63644475765/a-basic-jquery-examination
 permalink: /post/63644475765/a-basic-jquery-examination/
 tags: [javascript, jquery, html5, iinet, blog]
+metaDesc: "An email to iiNet reporting a bug on its modem login page, where a missing # in a jQuery selector stopped the login button from doing anything."
 ---
 
 <p>An email I sent to iiNet earlier this evening. It bounced: <code>Sorry, no mailbox here by that name. (#5.1.1)</code>&#160;; so posting it here instead!</p>

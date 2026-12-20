@@ -5,6 +5,7 @@ date: '2010-06-17T11:22+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/06/17/use-servlet-filters-for-user-authentication/
 permalink: /2010/06/17/use-servlet-filters-for-user-authentication/
 tags: [authentication, code, filter, http, java, java-ee, jsp, mvc, security, servlet]
+metaDesc: "Why checking authentication inside each JSP and forwarding is unsafe in a Java web app, and how to use servlet filters to enforce access restrictions instead."
 ---
 
 <p>When creating a Java web application that requires access restrictions on some pages, one way to do it is to include user authentication logic within each JSP, or perhaps in a JSP fragment that is included in all of these JSPs. In that code perform a redirect or forward to an access denied page.</p>
@@ -19,32 +20,34 @@ req.getRequestDispatcher(&quot;/accessDenied.html&quot;).forward(request, respon
     public abstract class LoginFilter implements javax.servlet.Filter {
         protected ServletContext servletContext
 
-        public void init(FilterConfig filterConfig) {
-            servletContext = filterConfig.getServletContext();
-        }
-
-        public void doFilter(
-            ServletRequest request, ServletResponse response, FilterChain chain)
-            throws IOException, ServletException {
-            HttpServletRequest req = (HttpServletRequest)request;
-            HttpServletResponse resp = (HttpServletResponse)response;
-
-            if (!isAuth()) {
-                resp.sendError(HttpServletResponse.SC_UNAUTHORIZED);
-                return; //break filter chain, requested JSP/servlet will not be executed
-            }
-
-            //propagate to next element in the filter chain, ultimately JSP/ servlet gets executed
-            chain.doFilter(request, response);
-        }
-
-        /**
-         * logic to accept or reject access to the page, check log in status
-         * @return true when authentication is deemed valid
-         */
-        protected abstract boolean isAuth();
-
+```java
+    public void init(FilterConfig filterConfig) {
+        servletContext = filterConfig.getServletContext();
     }
+
+    public void doFilter(
+        ServletRequest request, ServletResponse response, FilterChain chain)
+        throws IOException, ServletException {
+        HttpServletRequest req = (HttpServletRequest)request;
+        HttpServletResponse resp = (HttpServletResponse)response;
+
+        if (!isAuth()) {
+            resp.sendError(HttpServletResponse.SC_UNAUTHORIZED);
+            return; //break filter chain, requested JSP/servlet will not be executed
+        }
+
+        //propagate to next element in the filter chain, ultimately JSP/ servlet gets executed
+        chain.doFilter(request, response);
+    }
+
+    /**
+     * logic to accept or reject access to the page, check log in status
+     * @return true when authentication is deemed valid
+     */
+    protected abstract boolean isAuth();
+
+}
+```
 </pre>
 <p>Subclass the `LoginFilter` as a concrete class, `MemberLoginFilter`, by implementing the `isAuth` method. In this case add logic that determines whether a user is currently logged in. This post does not cover how this is done; in a nutshell, this would typically involve retrieving objects from the current HTTP session, and determining whether a user has logged in during the current session by comparing the values or states of these objects.</p>
 <p>Now edit the `web.xml` configuration for the web application archive (WAR), to make the web app aware of the filter and what pages it should map to.</p>

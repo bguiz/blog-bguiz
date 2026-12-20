@@ -5,6 +5,7 @@ date: '2013-09-02T09:02+11:00'
 originalUrl: http://blog.bguiz.com/post/60018947047/long-lived-models-in-single-page-apps
 permalink: /post/60018947047/long-lived-models-in-single-page-apps/
 tags: [javascript, memory, memory leak, MVC, single page app, backbonejs, backbone relational, identity map, blog]
+metaDesc: "Why model state is hard to manage in long-lived single page apps, and three techniques for handling it, from the old-fashioned approach to always-on models."
 ---
 
 <p>In single page applications (SPAs), when the users navigates from one &#8220;page&#8221; to another, what the browser really does is stay to on the same page, and use Javascript to re-render most of the DOM. No further HTTP requests are made by the browser to obtain a new HTML page, instead Javascript (usually  the SPA framework) loads more data in the form of JSON, and more Javascript (usually the templating engine or the SPA framework) re-renders this as new DOM, replacing the old DOM. More Javascript - the SPA framework&#8217;s routing component - will also update the URL, using hash fragments, or the history API.</p>

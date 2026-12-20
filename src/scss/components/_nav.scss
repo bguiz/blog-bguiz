@@ -1,43 +1,43 @@
 .nav {
+  @include media-query('md') {
+    margin-left: auto;
+  }
+
   &__list {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    -ms-overflow-style: none;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    // Cancel the first and last link's horizontal padding so the text lines up with the content edge
+    margin-left: -0.4rem;
+    margin-right: -0.4rem;
 
-    &::-webkit-scrollbar {
-      display: none;
-    }
-
-    > * + * {
-      margin-left: get-size(500);
+    @include media-query('md') {
+      justify-content: flex-end;
     }
   }
 
-  &__item {
-    padding: get-size(300) 0;
-    flex-shrink: 0;
+  &__item a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 0.4rem;
+    color: currentColor;
+    text-decoration: none;
 
-    a {
-      color: currentColor;
+    @include apply-utility('weight', 'mid');
 
-      @include apply-utility('weight', 'mid');
+    // The icon font carries its own side margins
+    .demo-icon {
+      margin: 0 0.25em 0 0;
+    }
 
-      &:not(:hover) {
-        text-decoration: none;
-      }
+    &:hover span {
+      text-decoration: underline;
+    }
+
+    &[aria-current] span {
+      text-decoration: underline;
+      text-decoration-thickness: 0.15em;
+      text-underline-offset: 0.3em;
     }
   }
-}
-
-.nav__item {
-  padding: .1rem 0;
-}
-.nav__item a {
-  text-decoration: none;
-}
-.nav__item a:hover span{
-  text-decoration: underline;
-}
-.header .nav .nav__list {
-  margin-bottom: -1.6rem;
 }

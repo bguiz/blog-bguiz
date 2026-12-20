@@ -5,6 +5,7 @@ date: '2010-04-01T11:59+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/01/deploying-python-iview-on-windows/
 permalink: /2010/04/01/deploying-python-iview-on-windows/
 tags: [build, howto, iview, python, rtmpdump, windows]
+metaDesc: "How to get Jeremy Visser’s python iView and rtmpdump working on Windows, to download ABC iView programs and watch them without streaming lag."
 ---
 
 <p>I have recently been getting rather annoyed with the streaming problems with ABC&#8217;s iView. It started with intermittent cut outs, and then soon degraded to really bad lags and even audio and video getting out of sync, and playing at half or quarter speed. In a nutshell, it became unwatchable. I complained to the support of my ISP, <a href="http://iinet.net.au">iiNet</a>, however they did not help &#8211; and maybe it isn&#8217;t entirely their fault either. Since streaming was broken, I thought why not buffer the entire program at a time instead, at least until iiNet and ABC fix their servers.</p>

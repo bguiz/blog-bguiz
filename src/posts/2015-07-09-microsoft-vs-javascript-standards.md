@@ -3,6 +3,7 @@ title: Microsoft vs Javascript standards
 date: '2015-07-09T12:38+11:00'
 comments: true
 tags: [windows, rant, javascript, standards]
+metaDesc: "A rant about WinJS departing from standard Javascript behaviour, such as how errors are handled, and a plea for Microsoft to follow web standards."
 ---
 
 `<rant>`

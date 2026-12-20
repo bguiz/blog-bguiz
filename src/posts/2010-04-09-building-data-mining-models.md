@@ -5,6 +5,7 @@ date: '2010-04-09T07:10+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/09/building-data-mining-models/
 permalink: /2010/04/09/building-data-mining-models/
 tags: [coursework, data mining, learn]
+metaDesc: "Study notes on building data mining models: training versus test data sets, basic evaluation methods and metrics, and boosting and bagging to improve accuracy."
 ---
 
 <p>In order to build the models used in data mining, one will need a set of data for training the learning algorithm, and then another set to evaluate the model built by the learning algorithm. Some basic evaluation methods and metrics are explored. Additionally, advanced techniques such as boosting and bagging may be applied to improve accuracy.</p>

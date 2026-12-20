@@ -5,6 +5,7 @@ date: '2010-04-25T03:54+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/25/python-antigravity-easter-egg/
 permalink: /2010/04/25/python-antigravity-easter-egg/
 tags: [code, easterEgg, python, xkcd]
+metaDesc: "Python’s hidden antigravity module, inspired by an XKCD comic: type import antigravity to see the easter egg, plus a link to its source code."
 ---
 
 <p>Was reading some old XKCD, and I came across this one:<br />

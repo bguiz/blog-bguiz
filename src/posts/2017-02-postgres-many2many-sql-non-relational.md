@@ -3,6 +3,7 @@ title: PostgreSql Many-to-Many with Non-relational SQL
 date: '2017-02-26T21:20+11:00'
 tags: [sql, postgres, relational]
 socialImage: /images/posts/postgres-many2many-sql-non-relational.png
+metaDesc: "How PostgreSQL can handle many-to-many relationships without the usual two joins on reads, by using its non-relational SQL features."
 ---
 
 Many to many relationships are usually quite expensive in relational databases.

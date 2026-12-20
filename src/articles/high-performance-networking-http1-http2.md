@@ -3,6 +3,7 @@ title: High Performance Networking HTTP1 HTTP2
 date: '2014-08-08T20:47+11:00'
 comments: true
 tags: [git, github, commandline]
+metaDesc: "Notes on High Performance Browser Networking: HTTP/1.1 and HTTP/2 recommendations such as fewer requests, keepalive, pipelining and gzip."
 ---
 
 ## [Chapter 11: HTTP/1](http://chimera.labs.oreilly.com/books/1230000000545/ch11.html)

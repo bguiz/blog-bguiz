@@ -3,6 +3,7 @@ title: Open Source Project Stewardship
 date: '2015-03-31T20:04+11:00'
 comments: true
 tags: [oss, software, steward, maintainer, lint, test, coverage, github, travis, coveralls]
+metaDesc: "Guidance on being a good steward of open source projects you maintain or contribute to, covering linting, testing, coverage and hosted services."
 ---
 
 - You have just embarked on your journey as an open source developer

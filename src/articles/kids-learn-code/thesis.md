@@ -4,6 +4,7 @@ date: '2015-04-07T11:58+11:00'
 comments: true
 draft: true
 tags: [thesis, kids, teach, programming, school, syllabus]
+metaDesc: "A thesis on teaching children to code: what they actually need to learn first, and why jumping straight into programming leaves many behind."
 ---
 
 I have been thinking, and doing much reading

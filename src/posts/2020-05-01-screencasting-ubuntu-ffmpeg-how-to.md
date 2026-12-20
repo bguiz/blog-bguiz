@@ -3,6 +3,7 @@ title: 'How to screencast on Ubuntu using FFmpeg'
 date: '2020-04-01T22:45:00+08:00'
 tags: [video, ffmpeg]
 socialImage: /images/posts/screencasting-ubuntu-how-to.png
+metaDesc: "How to record your screen and voice on Ubuntu using FFmpeg, so you can make replayable webinar recordings without relying on the webinar platform."
 ---
 
 Screencasting, for the purposes of this post,

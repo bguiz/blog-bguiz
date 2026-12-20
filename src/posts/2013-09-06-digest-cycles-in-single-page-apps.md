@@ -5,6 +5,7 @@ date: '2013-09-06T09:02+11:00'
 originalUrl: http://blog.bguiz.com/post/60397801810/digest-cycles-in-single-page-apps
 permalink: /post/60397801810/digest-cycles-in-single-page-apps/
 tags: [javascript, game loop, digest cycle, dirty checking, emberjs, angularjs, backbonejs, single page app, optimisation, blog]
+metaDesc: "A concise look at digest cycles in JavaScript single page apps, tracing the idea back to the game loop, with a link to the accompanying slides."
 ---
 
 <p>We will be taking a very concise look into digest cycles, and their use in Javascript single page applications.</p>

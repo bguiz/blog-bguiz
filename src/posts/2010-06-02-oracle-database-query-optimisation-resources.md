@@ -5,6 +5,7 @@ date: '2010-06-02T03:12+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/06/02/oracle-database-query-optimisation-resources/
 permalink: /2010/06/02/oracle-database-query-optimisation-resources/
 tags: [algorithm, database, optimisation, oracle, sql]
+metaDesc: "A curated list of Oracle SQL query optimisation resources, from execution plans and autotrace to hints and tuning techniques, plus Selinger’s 1979 paper."
 ---
 
 <p>Here are the resources I find most useful for Oracle SQL query optimisartion, ordered from basic to advanced.</p>

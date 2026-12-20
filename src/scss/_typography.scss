@@ -67,6 +67,7 @@ h1,
 h2,
 h3 {
   @include apply-utility('font', 'serif');
+  text-wrap: balance;
 }
 
 h1 {

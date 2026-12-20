@@ -5,6 +5,7 @@ date: '2013-04-25T02:36+11:00'
 originalUrl: http://blog.bguiz.com/post/48833558022/haskell-basics-4-on-fpcomplete
 permalink: /post/48833558022/haskell-basics-4-on-fpcomplete/
 tags: [haskell, beginner, tutorial, functional programming, blog]
+metaDesc: "Announces lesson four of the Haskell Basics series on FP Complete, covering list comprehensions and a FizzBuzz solution using tail recursion."
 ---
 
 <p>The fourth installment in my <a href="https://www.fpcomplete.com/user/bguiz?" target="_blank">Haskell Basics series</a> is now available on FP complete.</p>

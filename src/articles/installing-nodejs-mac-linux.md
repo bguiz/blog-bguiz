@@ -3,6 +3,7 @@ title: Installing NodeJs on Mac and Linux
 date: '2015-02-23T23:31+11:00'
 comments: true
 tags: [nodejs, mac, linux, sudo]
+metaDesc: "How to avoid EACCESS errors when installing NodeJs on Mac and Linux, where the default install directories need sudo for global modules."
 ---
 
 So you have tried the

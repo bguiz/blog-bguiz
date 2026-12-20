@@ -5,6 +5,7 @@ date: '2010-05-21T07:42+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/05/21/python-iview-on-ubuntu/
 permalink: /2010/05/21/python-iview-on-ubuntu/
 tags: [howto, iview, linux, python, rtmpdump]
+metaDesc: "A single bash script that installs python iView, rtmpdump and their dependencies on Ubuntu, as a simpler counterpart to the Windows setup."
 ---
 
 <p>This is the Ubuntu counterpart to my <a href="/2010/04/01/deploying-python-iview-on-windows/">earlier post about deploying python iView on Windows</a> (<a href="http://jeremy.visser.name/2009/08/30/python-iview/">python iView homepage</a>).</p>

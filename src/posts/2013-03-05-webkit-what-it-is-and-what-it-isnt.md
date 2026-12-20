@@ -5,6 +5,7 @@ date: '2013-03-05T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/44540984280/webkit-what-it-is-and-what-it-isnt
 permalink: /post/44540984280/webkit-what-it-is-and-what-it-isnt/
 tags: [webkit, html5]
+metaDesc: "A summary of Paul Irish’s WebKit for Developers: why WebKit ports differ from one another, and how its large layout test suite helps you explore web features."
 ---
 
 <p>Paul Irish, platform evangelist for Google Chrome, breaks this down for us: <a href="http://paulirish.com/2013/webkit-for-developers/" title="WebKit for Developers" target="_blank">Webkit for developers</a></p>

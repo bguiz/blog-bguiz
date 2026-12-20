@@ -3,6 +3,7 @@ title: First contribution to Rust Compiler
 date: '2015-04-29T19:12+11:00'
 comments: true
 tags: [rust, opensource]
+metaDesc: "A step-by-step account of a first contribution to the Rust compiler: adding a detailed error message, then verification, submission and CI."
 ---
 
 I made my first contribution to the Rust compiler yesterday evening!

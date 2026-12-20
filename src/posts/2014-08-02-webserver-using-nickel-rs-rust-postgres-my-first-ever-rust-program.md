@@ -3,6 +3,7 @@ title: My First Rust Program - A Web Server Using Nickel.rs and rust-postgres
 date: '2014-08-02T10:59+11:00'
 comments: true
 tags: [rust, postgres, nickelrs, experiments]
+metaDesc: "A first Rust program: a basic HTTP server built with Nickel.rs that reads and writes PostgreSQL data, shared as newbie code with open TODOs."
 ---
 
 [Rust](http://www.rust-lang.org/) is a new programming language,

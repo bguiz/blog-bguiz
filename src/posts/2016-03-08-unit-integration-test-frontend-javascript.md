@@ -3,6 +3,7 @@ title: Unit and Integration Testing Front-end Javascript
 date: '2016-03-08T21:47+11:00'
 comments: true
 tags: [test, unit, integration, automation, javascript, frontend]
+metaDesc: "How to unit test front-end Javascript with Karma and integration test it with WebdriverIO, with a starter project on GitHub."
 ---
 
 tl;dr= Reference/starter project can be found at

@@ -5,6 +5,7 @@ date: '2014-06-05T10:02+11:00'
 originalUrl: http://blog.bguiz.com/post/87886873815/ember-cli-voyage-begins
 permalink: /post/87886873815/ember-cli-voyage-begins/
 tags: [javascript, emberjs, ember-cli, github, stackoverflow]
+metaDesc: "Getting started with ember-cli, Stefan Penner’s successor to Ember App Kit, and what to expect when adopting a beta, bleeding-edge toolchain."
 ---
 
 <p><a href="https://twitter.com/stefanpenner" target="_blank">Stefan Penner</a>

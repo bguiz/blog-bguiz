@@ -3,6 +3,7 @@ title: Migrating from Tumblr and Wordpress to Docpad - Static Site Generation
 date: '2014-07-08T23:30+11:00'
 comments: true
 tags: [blog, tumblr, wordpress, docpad, static site generation, markdown]
+metaDesc: "The case for moving a blog from Tumblr and WordPress to a static site generator: a local copy of every asset that you can edit and publish freely."
 ---
 
 I currently write my blog using [tumblr](http://tumblr.com),

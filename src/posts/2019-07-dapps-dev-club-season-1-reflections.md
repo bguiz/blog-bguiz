@@ -3,6 +3,7 @@ title: DApps Dev Club Season 1 reflections
 date: '2019-07-16T22:45:00+08:00'
 tags: [dappsdevclub, events, reflections]
 socialImage: /images/posts/dadc-s01-reflections.png
+metaDesc: "Personal reflections on running DApps Dev Club’s first season: what went well, what to improve, topics to research and plans for next season."
 ---
 
 We've recently published

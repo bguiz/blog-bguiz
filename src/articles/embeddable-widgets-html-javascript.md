@@ -3,6 +3,7 @@ title: Creating 3rd-party Embeddable Widgets in HTML and JS
 date: '2014-08-11T21:22+11:00'
 comments: true
 tags: [javascript, html, embed, widget, nodejs]
+metaDesc: "How to build a third-party embeddable widget: an HTML and JavaScript snippet other sites can paste in, demonstrated with two NodeJs servers."
 ---
 
 All the social media sites have their own widgets,
@@ -37,12 +38,14 @@ using an embedded widget while remaining on the 3rd party site page.
 
 ## Node Up
 
-    mkdir embeddable-widget-demo
-    cd embeddable-widget-demo
-    npm init
-    #initialise your version control here, e.g. git init
-    npm install --save express ejs
-    mkdir -p views/{client,server}
+```bash
+mkdir embeddable-widget-demo
+cd embeddable-widget-demo
+npm init
+#initialise your version control here, e.g. git init
+npm install --save express ejs
+mkdir -p views/{client,server}
+```
 
 Now we create the entry point for NodeJs, in `index.js`.
 Import the required dependencies,
@@ -80,24 +83,26 @@ says what the URLs for the widgets are.
 Since we do not have that yet,
 we work it out at run time based on the IP address.
 
-    var networkInterfaces = os.networkInterfaces( );
+```javascript
+var networkInterfaces = os.networkInterfaces( );
 
-    function getIpAddress() {
-        var keys = Object.keys(networkInterfaces);
-        for (var x = 0; x < keys.length; ++x) {
-            var netIf = networkInterfaces[keys[x]];
-            for (var y = 0; y < netIf.length; ++ y) {
-                var addr = netIf[y];
-                if (addr.family === 'IPv4' && !addr.internal) {
-                    return addr.address;
-                }
+function getIpAddress() {
+    var keys = Object.keys(networkInterfaces);
+    for (var x = 0; x < keys.length; ++x) {
+        var netIf = networkInterfaces[keys[x]];
+        for (var y = 0; y < netIf.length; ++ y) {
+            var addr = netIf[y];
+            if (addr.family === 'IPv4' && !addr.internal) {
+                return addr.address;
             }
         }
-        return '127.0.0.1';
     }
+    return '127.0.0.1';
+}
 
-    var serverHost = '//'+getIpAddress()+':'+serverPort;
-    var platformScript = '/3rd/platform.js';
+var serverHost = '//'+getIpAddress()+':'+serverPort;
+var platformScript = '/3rd/platform.js';
+```
 
 We can now, at any time, run the server using the command `node index.js`.
 Right now, our servers do not do very much at all,
@@ -116,29 +121,33 @@ we work this out at run time.
 So we need to use a templating engine to render it,
 passing in the domain as a template variable.
 
-    clientApp.set('view engine', 'html');
-    clientApp.engine('html', ejs.renderFile);
-    clientApp.get('/', function(req, res) {
-        res.render('client/index', {
-            serverHost: serverHost,
-            platformScript: platformScript,
-        });
+```javascript
+clientApp.set('view engine', 'html');
+clientApp.engine('html', ejs.renderFile);
+clientApp.get('/', function(req, res) {
+    res.render('client/index', {
+        serverHost: serverHost,
+        platformScript: platformScript,
     });
+});
+```
 
 Of course, we now have to create the main page to have something to render.
 
-    // views/client/index.html
-    <div class="debug">
-        serverHost: <%= serverHost %>
-    </div>
+```html
+// views/client/index.html
+<div class="debug">
+    serverHost: <%= serverHost %>
+</div>
 
-    <p>Praesent blandit dolor. Sed non quam. In vel mi sit amet augue congue elementum. Morbi in ipsum sit amet pede facilisis laoreet. Donec lacus nunc, viverra nec, blandit vel, egestas et, augue. Vestibulum tincidunt malesuada tellus. Ut ultrices ultrices enim. Curabitur sit amet mauris. Morbi in dui quis est pulvinar ullamcorper. Nulla facilisi. Integer lacinia sollicitudin massa. Cras metus. Sed aliquet risus a tortor. </p>
-    <div class="foo-widget" data-foo-id="1"></div>
+<p>Praesent blandit dolor. Sed non quam. In vel mi sit amet augue congue elementum. Morbi in ipsum sit amet pede facilisis laoreet. Donec lacus nunc, viverra nec, blandit vel, egestas et, augue. Vestibulum tincidunt malesuada tellus. Ut ultrices ultrices enim. Curabitur sit amet mauris. Morbi in dui quis est pulvinar ullamcorper. Nulla facilisi. Integer lacinia sollicitudin massa. Cras metus. Sed aliquet risus a tortor. </p>
+<div class="foo-widget" data-foo-id="1"></div>
 
-    <p>Integer id quam. Morbi mi. Quisque nisl felis, venenatis tristique, dignissim in, ultrices sit amet, augue. Proin sodales libero eget ante. Nulla quam. Aenean laoreet. Vestibulum nisi lectus, commodo ac, facilisis ac, ultricies eu, pede. Ut orci risus, accumsan porttitor, cursus quis, aliquet eget, justo. Sed pretium blandit orci. Ut eu diam at pede suscipit sodales. Aenean lectus elit, fermentum non, convallis id, sagittis at, neque. Nullam mauris orci, aliquet et, iaculis et, viverra vitae, ligula. </p>
-    <div class="foo-widget" data-foo-id="2"></div>
+<p>Integer id quam. Morbi mi. Quisque nisl felis, venenatis tristique, dignissim in, ultrices sit amet, augue. Proin sodales libero eget ante. Nulla quam. Aenean laoreet. Vestibulum nisi lectus, commodo ac, facilisis ac, ultricies eu, pede. Ut orci risus, accumsan porttitor, cursus quis, aliquet eget, justo. Sed pretium blandit orci. Ut eu diam at pede suscipit sodales. Aenean lectus elit, fermentum non, convallis id, sagittis at, neque. Nullam mauris orci, aliquet et, iaculis et, viverra vitae, ligula. </p>
+<div class="foo-widget" data-foo-id="2"></div>
 
-    <script src="<%= serverHost %><%= platformScript %>" async></script>
+<script src="<%= serverHost %><%= platformScript %>" async></script>
+```
 
 This is, of course, **not** a complete HTML page.
 Please add all the additional markup required - `<html>`, `<head>`, `<body>`, et cetera.
@@ -154,29 +163,31 @@ Please add all the additional markup required - `<html>`, `<head>`, `<body>`, et
 The first thing that we need to to do, if using the page DOM method,
 is to enable cross origin resource sharing (CORS).
 
-    serverApp.use(function(req, res, next) {
-        console.log('cors middleware');
-        if ((/^\/api\/3rd\/.+$/).test(req.path)) {
-            //TODO if more security is required, perhaps ask each user to login to
-            //an admin panel and white list the domains that they would like to embed these widgets on
-            //Then test here that the domain matches
-            var corsOrigin = req.headers.origin;
-            var corsMethod = req.headers['access-control-request-method'];
-            var corsHeaders = req.headers['access-control-request-headers'];
-            var hasACorsFlag = corsOrigin || corsMethod || corsHeaders;
-            if (hasACorsFlag) {
-                res.header('Access-Control-Allow-Origin', corsOrigin);
-                res.header('Access-Control-Allow-Methods', corsMethod);
-                res.header('Access-Control-Allow-Headers', corsHeaders);
-                res.header('Access-Control-Max-Age', 60 * 60 * 24);
-                if (req.method === 'OPTIONS') {
-                    res.send(200);
-                    return;
-                }
+```javascript
+serverApp.use(function(req, res, next) {
+    console.log('cors middleware');
+    if ((/^\/api\/3rd\/.+$/).test(req.path)) {
+        //TODO if more security is required, perhaps ask each user to login to
+        //an admin panel and white list the domains that they would like to embed these widgets on
+        //Then test here that the domain matches
+        var corsOrigin = req.headers.origin;
+        var corsMethod = req.headers['access-control-request-method'];
+        var corsHeaders = req.headers['access-control-request-headers'];
+        var hasACorsFlag = corsOrigin || corsMethod || corsHeaders;
+        if (hasACorsFlag) {
+            res.header('Access-Control-Allow-Origin', corsOrigin);
+            res.header('Access-Control-Allow-Methods', corsMethod);
+            res.header('Access-Control-Allow-Headers', corsHeaders);
+            res.header('Access-Control-Max-Age', 60 * 60 * 24);
+            if (req.method === 'OPTIONS') {
+                res.send(200);
+                return;
             }
         }
-        next();
-    });
+    }
+    next();
+});
+```
 
 Disclaimer:
 This is not very secure, and you probably should **not** use it in production.
@@ -191,60 +202,66 @@ we work this out at run time.
 So we need to use a templating engine to render it,
 passing in the domain as a template variable.
 
-    serverApp.engine('js', ejs.renderFile);
-    serverApp.get(platformScript, function(req, res) {
-        res.render('server'+platformScript, {
-            serverHost: serverHost,
-            platformScript: platformScript,
-        });
+```javascript
+serverApp.engine('js', ejs.renderFile);
+serverApp.get(platformScript, function(req, res) {
+    res.render('server'+platformScript, {
+        serverHost: serverHost,
+        platformScript: platformScript,
     });
+});
 
-    // views/server/3rd/platform.js
-    'use strict';
-    /*globals document, console, XMLHttpRequest*/
+// views/server/3rd/platform.js
+'use strict';
+/*globals document, console, XMLHttpRequest*/
 
-    console.log('hello from server');
+console.log('hello from server');
 
-    (function(global) {
-        var serverHost = '<%= serverHost %>';
-        var elements = document.querySelectorAll('.foo-widget');
-        for (var i = 0; i < elements.length; ++i) {
-            var el = elements[i];
-            processElement(el);
+(function(global) {
+    var serverHost = '<%= serverHost %>';
+    var elements = document.querySelectorAll('.foo-widget');
+    for (var i = 0; i < elements.length; ++i) {
+        var el = elements[i];
+        processElement(el);
+    }
+
+    function processElement(el) {
+        var id = el.getAttribute('data-foo-id');
+        var processed = el.getAttribute('data-foo-processed');
+        if (!id || processed === 'done') {
+            //skip this one as it has either already been processed, or lacks an ID
+            //This is done to ensure logic is not executed twice in the event that the
+            //user erroneously embeds the script tag more than once on a single page
+            console.log('skipping element:', el);
+            return;
         }
-
-        function processElement(el) {
-            var id = el.getAttribute('data-foo-id');
-            var processed = el.getAttribute('data-foo-processed');
-            if (!id || processed === 'done') {
-                //skip this one as it has either already been processed, or lacks an ID
-                //This is done to ensure logic is not executed twice in the event that the
-                //user erroneously embeds the script tag more than once on a single page
-                console.log('skipping element:', el);
-                return;
-            }
-            var xhr = new XMLHttpRequest();
-            xhr.onload = function() {
-                el.innerHTML = 'foo-widget: '+this.responseText;
-                el.setAttribute('data-foo-processed', 'done');
-            };
-            xhr.open("GET", serverHost+'/api/3rd/foo-widget/init/'+id);
-            xhr.send();
-        }
-    }());
+        var xhr = new XMLHttpRequest();
+        xhr.onload = function() {
+            el.innerHTML = 'foo-widget: '+this.responseText;
+            el.setAttribute('data-foo-processed', 'done');
+        };
+        xhr.open("GET", serverHost+'/api/3rd/foo-widget/init/'+id);
+        xhr.send();
+    }
+}());
+```
 
 ### Respond to API Requests from Widgets
 
-    serverApp.get('/api/3rd/foo-widget/init/:id', function(req, res) {
-        var id = req.params.id;
-        res.send('api response #'+id);
-    });
+```javascript
+serverApp.get('/api/3rd/foo-widget/init/:id', function(req, res) {
+    var id = req.params.id;
+    res.send('api response #'+id);
+});
+```
 
 ## Testing it all together
 
 Run the servers that we just created:
 
-    node index.js
+```bash
+node index.js
+```
 
 Fire up a browser, and open up the developer tools:
 `Ctrl+Shift+C` in both Chrome and Firefox.
@@ -284,21 +301,23 @@ widgets for multiple platforms (or namespaces).
 After `fooWidget.setAttribute('data-foo-processed', 'done');`,
 add the following:
 
-    // views/server/3rd/foo/platform.js
-    var fooWidgetButton = fooWidget.querySelector('.bar-button');
-    if (!fooWidgetButton) {
-        return;
-    }
-    var fooWidgetButtonFunction = function() { /* ... */ };
-    if (fooWidgetButton.addEventListener) {
-        fooWidgetButton.addEventListener('click', fooWidgetButtonFunction);
-    }
-    else if (fooWidgetButton.attachEvent) {
-        fooWidgetButton.attachEvent('onclick', fooWidgetButtonFunction);
-    }
-    else {
-        fooWidgetButton.onclick = fooWidgetButtonFunction;
-    }
+```javascript
+// views/server/3rd/foo/platform.js
+var fooWidgetButton = fooWidget.querySelector('.bar-button');
+if (!fooWidgetButton) {
+    return;
+}
+var fooWidgetButtonFunction = function() { /* ... */ };
+if (fooWidgetButton.addEventListener) {
+    fooWidgetButton.addEventListener('click', fooWidgetButtonFunction);
+}
+else if (fooWidgetButton.attachEvent) {
+    fooWidgetButton.attachEvent('onclick', fooWidgetButtonFunction);
+}
+else {
+    fooWidgetButton.onclick = fooWidgetButtonFunction;
+}
+```
 
 Turns out that when using raw Javascript,
 without the aid a framework or a library like jQuery,
@@ -306,25 +325,27 @@ responding to a simple click event can be quite tricky to do properly!
 
 The implementation of the click handler function would be:
 
-    var fooWidgetButtonFunction = function() {
-        //TODO disable the button temporarily to prevent double-click
-        var barXhr = new XMLHttpRequest();
-        barXhr.onload = function() {
-            var result = JSON.parse(this.responseText);
-            console.log(result);
-            var barPara = fooWidget.querySelector('.bar');
-            if (barPara) {
-                barPara.innerHTML = JSON.stringify(result);
-            }
-        };
-        barXhr.open('POST', serverHost+'/api/3rd/foo/widget/'+id+'/bar?partyId='+partyId);
-        var content = {
-            fooId: id,
-        };
-        content = JSON.stringify(content);
-        barXhr.setRequestHeader('Content-type', 'application/json');
-        barXhr.send(content);
+```javascript
+var fooWidgetButtonFunction = function() {
+    //TODO disable the button temporarily to prevent double-click
+    var barXhr = new XMLHttpRequest();
+    barXhr.onload = function() {
+        var result = JSON.parse(this.responseText);
+        console.log(result);
+        var barPara = fooWidget.querySelector('.bar');
+        if (barPara) {
+            barPara.innerHTML = JSON.stringify(result);
+        }
     };
+    barXhr.open('POST', serverHost+'/api/3rd/foo/widget/'+id+'/bar?partyId='+partyId);
+    var content = {
+        fooId: id,
+    };
+    content = JSON.stringify(content);
+    barXhr.setRequestHeader('Content-type', 'application/json');
+    barXhr.send(content);
+};
+```
 
 This sends off another `XMLHttpRequest`,
 this time a `POST` with a post body.
@@ -333,23 +354,27 @@ We add the following API to accept this `POST` request.
 At the moment, it is not much more than a glorified `echo` API -
 sufficient for the pruposes of this demo though:
 
-    // index.js
-    serverApp.post('/api/3rd/:platform/widget/:id/:action', function(req, res) {
-        var id = req.params.id;
-        var action = req.params.action;
-        var partyId = req.query.partyId;
-        var platformWidgetInitPath = platformWidgetInitPathTemplate.replace(':platform', req.params.platform);
-        res.send({
-            action: req.params.action,
-            success: true, //In this demo, all actions succeed
-            content: req.body,
-        });
+```javascript
+// index.js
+serverApp.post('/api/3rd/:platform/widget/:id/:action', function(req, res) {
+    var id = req.params.id;
+    var action = req.params.action;
+    var partyId = req.query.partyId;
+    var platformWidgetInitPath = platformWidgetInitPathTemplate.replace(':platform', req.params.platform);
+    res.send({
+        action: req.params.action,
+        success: true, //In this demo, all actions succeed
+        content: req.body,
     });
+});
+```
 
 Add the following constant to the top of the file.
 
-    // index.js
-    var platformWidgetInitPathTemplate = '/3rd/:platform/widget-init.html';
+```javascript
+// index.js
+var platformWidgetInitPathTemplate = '/3rd/:platform/widget-init.html';
+```
 
 ### Adding inline CSS styles to widgets
 
@@ -357,42 +382,46 @@ In the platform Javascript file,
 we create a new function that will inject a `style` tag into the DOM
 that contains the CSS that we require.
 
-    // server/3rd/genbook/platform.js
-    function injectStyles() {
-        var css = '<%= inlineCss %>';
-        var style = document.createElement('style');
-        style.type = 'text/css';
-        if (style.styleSheet) {
-            style.styleSheet.cssText = css;
-        }
-        else {
-            style.appendChild(document.createTextNode(css));
-        }
-        var head = document.head || document.querySelector('head');
-        head.appendChild(style);
+```javascript
+// server/3rd/genbook/platform.js
+function injectStyles() {
+    var css = '<%= inlineCss %>';
+    var style = document.createElement('style');
+    style.type = 'text/css';
+    if (style.styleSheet) {
+        style.styleSheet.cssText = css;
     }
+    else {
+        style.appendChild(document.createTextNode(css));
+    }
+    var head = document.head || document.querySelector('head');
+    head.appendChild(style);
+}
+```
 
 Of course, it would be crazy to write the CSS right here,
 in a Javascript string literal,
 so we shall defer that to the templating engine and the platform server.
 
-    // index.js
-    serverApp.get(platformScriptPathTemplate, function(req, res) {
-        var partyId = req.query.partyId;
-        var platformScriptPath = platformScriptPathTemplate.replace(':platform', req.params.platform);
-        var platformStylePath = platformStylePathTemplate.replace(':platform', req.params.platform);
-        //TODO inserting the CSS file into the platform script like this is quite wasteful
-        //This is a prime candidate for refactoring or at the very least result caching
-        fs.readFile(path.normalize(platformStylePath), function(err, data) {
-            data = ((!err && data && data.toString()) || '').replace( /(?:\r\n|\r|\n)/g , ' ');
-            res.render('server'+platformScriptPath, {
-                partyId: partyId,
-                serverHost: serverHost,
-                platformScript: platformScriptPath,
-                inlineCss: data,
-            });
+```javascript
+// index.js
+serverApp.get(platformScriptPathTemplate, function(req, res) {
+    var partyId = req.query.partyId;
+    var platformScriptPath = platformScriptPathTemplate.replace(':platform', req.params.platform);
+    var platformStylePath = platformStylePathTemplate.replace(':platform', req.params.platform);
+    //TODO inserting the CSS file into the platform script like this is quite wasteful
+    //This is a prime candidate for refactoring or at the very least result caching
+    fs.readFile(path.normalize(platformStylePath), function(err, data) {
+        data = ((!err && data && data.toString()) || '').replace( /(?:\r\n|\r|\n)/g , ' ');
+        res.render('server'+platformScriptPath, {
+            partyId: partyId,
+            serverHost: serverHost,
+            platformScript: platformScriptPath,
+            inlineCss: data,
         });
     });
+});
+```
 
 Here, we modify the platform server route which serves the platform Javascript
 to read the platform CSS file, strip it off new line chaarcters,
@@ -451,43 +480,53 @@ and that [neither are very secure](http://stackoverflow.com/a/25260056/194982).
 Firstly, determine whether we wish to use `iframe`s -
 let us use them by default:
 
-    // index.js
-    var defaults = {
-        EMBED_TYPE: 'iframe',
-        //...
-    };
-    //NOTE Set EMBED_TYPE to "iframe" or "dom"
-    var useIframe = (process.env.EMBED_TYPE || defaults.EMBED_TYPE) === 'iframe';
+```javascript
+// index.js
+var defaults = {
+    EMBED_TYPE: 'iframe',
+    //...
+};
+//NOTE Set EMBED_TYPE to "iframe" or "dom"
+var useIframe = (process.env.EMBED_TYPE || defaults.EMBED_TYPE) === 'iframe';
+```
 
 In the same file, we enables CORS through our own middleware:
 
-    //enable CORS
-    serverApp.use(function(req, res, next) { /* ... */ });
+```javascript
+//enable CORS
+serverApp.use(function(req, res, next) { /* ... */ });
+```
 
 Change this, such that the middleware only gets added when `useIframe` is true.
 
-    //enable CORS - only if not using iframes
-    if (!useIframe) {
-        serverApp.use(function(req, res, next) { /* ... */ });
-    }
+```javascript
+//enable CORS - only if not using iframes
+if (!useIframe) {
+    serverApp.use(function(req, res, next) { /* ... */ });
+}
+```
 
 We also pass the `useIframe` flag into the `render` statement
 when serving the platform script:
 
-    res.render('server'+platformScriptPath, {
-        partyId: partyId,
-        serverHost: serverHost,
-        platformScript: platformScriptPath,
-        inlineCss: data,
-        useIframe: useIframe,
-    });
+```javascript
+res.render('server'+platformScriptPath, {
+    partyId: partyId,
+    serverHost: serverHost,
+    platformScript: platformScriptPath,
+    inlineCss: data,
+    useIframe: useIframe,
+});
+```
 
 ### Platform script inserts `iframe` instead
 
 Capture the `useIframe` variable in a template:
 
-    // views/server/3rd/foo/platform.js
-    var useIframe = <%= useIframe %>;
+```javascript
+// views/server/3rd/foo/platform.js
+var useIframe = <%= useIframe %>;
+```
 
 In the `processFooWidget` function,
 split the existing logic that deals with initialising the widget
@@ -496,14 +535,16 @@ into a new function, called `createFooWidget`.
 In this function, use templating to create two different render paths,
 depending on whether `useIframe` is true or false.
 
-    function createFooWidget(fooWidget, id) {
-        <% if (useIframe) { %>
-            /* ... */
-        <% } else { %>
-            var xhr = new XMLHttpRequest();
-            /* (existing same-page DOM code) */
-        <% } %>
-    }
+```javascript
+function createFooWidget(fooWidget, id) {
+    <% if (useIframe) { %>
+        /* ... */
+    <% } else { %>
+        var xhr = new XMLHttpRequest();
+        /* (existing same-page DOM code) */
+    <% } %>
+}
+```
 
 In the render path for when `useIframe` is true,
 we create the `iframe` as a DOM element,
@@ -512,20 +553,22 @@ and simply set its source to the widget HTML.
 When we do, the URL that the widget HTML is slightly modified,
 to include an extra query parameter, `iframe=true`.
 
-    var iframe = document.createElement('iframe');
-    iframe.setAttribute('src', serverHost+'/api/3rd/foo/widget/'+id+'/init?iframe=true&partyId='+partyId);
-    iframe.setAttribute('class', 'foo-widget-iframe');
-    iframe.setAttribute('data-foo-id', id);
-    iframe.setAttribute('width', '200px');
-    iframe.setAttribute('frameborder', '0');
-    iframe.setAttribute('scrolling', 'no');
-    iframe.style.border = 'none';
-    iframe.style.height = '200px';
-    iframe.style.width = '200px';
-    iframe.style.position = 'relative';
-    iframe.style.overflow = 'hidden';
-    fooWidget.appendChild(iframe);
-    fooWidget.setAttribute('data-foo-processed', 'done');
+```javascript
+var iframe = document.createElement('iframe');
+iframe.setAttribute('src', serverHost+'/api/3rd/foo/widget/'+id+'/init?iframe=true&partyId='+partyId);
+iframe.setAttribute('class', 'foo-widget-iframe');
+iframe.setAttribute('data-foo-id', id);
+iframe.setAttribute('width', '200px');
+iframe.setAttribute('frameborder', '0');
+iframe.setAttribute('scrolling', 'no');
+iframe.style.border = 'none';
+iframe.style.height = '200px';
+iframe.style.width = '200px';
+iframe.style.position = 'relative';
+iframe.style.overflow = 'hidden';
+fooWidget.appendChild(iframe);
+fooWidget.setAttribute('data-foo-processed', 'done');
+```
 
 ### Move platform logic from platform to widget HTML
 

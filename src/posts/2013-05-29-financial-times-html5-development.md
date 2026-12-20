@@ -5,6 +5,7 @@ date: '2013-05-29T08:37+11:00'
 originalUrl: http://blog.bguiz.com/post/51592484955/financial-times-html5-development
 permalink: /post/51592484955/financial-times-html5-development/
 tags: [blog, html5, javascript, css, open source]
+metaDesc: "Notes on the Financial Times engineers’ write-up of building their HTML5 web app: avoiding JavaScript for rendering, modular views and native-like performance."
 ---
 
 <p>Read this really interesting articles by an engineer from the <a href="http://coding.smashingmagazine.com/2013/05/23/building-the-new-financial-times-web-app/" target="_blank">Financial Times on developing their new app using HTML5</a>. I have summarised my learning points and added some comments below.</p>

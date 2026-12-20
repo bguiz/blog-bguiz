@@ -5,6 +5,7 @@ date: '2013-02-18T11:23+11:00'
 originalUrl: http://blog.bguiz.com/post/43394807213/melbourne-transport-released
 permalink: /post/43394807213/melbourne-transport-released/
 tags: [hive, app, release, melbourne, transport]
+metaDesc: "Release announcement for Melbourne Transport, an Android app that gives train, tram, bus and walking routes between any two places in Melbourne."
 ---
 
 <p>Melbourne Transport released</p>

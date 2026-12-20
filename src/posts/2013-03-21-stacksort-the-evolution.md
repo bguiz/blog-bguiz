@@ -5,6 +5,7 @@ date: '2013-03-21T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/45835646246/stacksort-the-evolution
 permalink: /post/45835646246/stacksort-the-evolution/
 tags: [xkcd, stacksort, sort, ai, stackoverflow]
+metaDesc: "Follows StackSort from an xkcd joke to a working site that runs StackOverflow answers until a list ends up sorted, and what it inspired next."
 ---
 
 <p>The seed is planted by XKCD <a href="http://xkcd.com/1185/" target="_blank"> <img alt="Ineffective Sorts" src="http://imgs.xkcd.com/comics/ineffective_sorts.png" title="StackSort connects to StackOverflow, searches for 'sort a list', and downloads and runs code snippets until the list is sorted."/></a></p>

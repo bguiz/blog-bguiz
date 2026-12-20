@@ -5,6 +5,7 @@ date: '2013-06-13T01:01+11:00'
 originalUrl: http://blog.bguiz.com/post/52839657187/melbjs-june-2013-summary
 permalink: /post/52839657187/melbjs-june-2013-summary/
 tags: [html5, javascript, emberjs, angularjs, css, bem, melbjs, blog]
+metaDesc: "Highlights from the June 2013 MelbJS meetup: optimising JavaScript for speed, running Ember and Angular in production, and CSS Block, Element, Modifier."
 ---
 
 <p>MelbJS held an event this evening, and the turnout was amazing in spite of the dreary weather. If I recall right it was the biggest turnout for this event to date.</p>

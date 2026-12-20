@@ -4,6 +4,7 @@ date: '2015-04-09T22:21+11:00'
 comments: true
 draft: true
 tags: [thesis, kids, teach, programming, school, syllabus]
+metaDesc: "Draft syllabus outline for teaching kids programming, listing fundamental concepts such as variables, boolean logic and counting, then building blocks."
 ---
 
 ## Contents

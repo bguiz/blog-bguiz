@@ -3,6 +3,7 @@ title: SVG 9-slice scaling
 date: '2015-01-22T21:02+11:00'
 comments: true
 tags: [svg, scaling]
+metaDesc: "Why 9-slice scaling is hard in SVG, which cannot mix percentage and fixed dimensions, and the workaround the SVG specification provides."
 ---
 
 [SVGs](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics) are a thing.

@@ -5,6 +5,7 @@ date: '2013-10-16T06:01+11:00'
 originalUrl: http://blog.bguiz.com/post/64190534126/an-update-on-qryq
 permalink: /post/64190534126/an-update-on-qryq/
 tags: [qryq, nodejs, javascript, update, publish, blog]
+metaDesc: "Changes to qryq since its first announcement: GPL v3 licence, inline result references, inferred dependencies, unit tests, and publication on npm."
 ---
 
 <p>Some important changes to <a href="https://github.com/bguiz/qryq" target="_blank">qryq</a> since its <a href="http://bguiz.com/post/54620002947/qryq" target="_blank">first announcement</a>:</p>

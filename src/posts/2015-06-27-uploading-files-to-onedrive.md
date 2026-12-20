@@ -3,6 +3,7 @@ title: Uploading Files to Onedrive in Cordova App
 date: '2015-06-27T19:24+11:00'
 comments: true
 tags: [windows, cordova, javascript, onedrive, livesdk]
+metaDesc: "Walks through uploading files to OneDrive from a Windows Phonegap/Cordova app built in Visual Studio 2015, including LiveSDK authentication."
 ---
 
 ## Overview

@@ -5,6 +5,7 @@ date: '2010-03-28T02:22+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/03/28/how-to-transform-an-operational-database-into-a-data-warehouse/
 permalink: /2010/03/28/how-to-transform-an-operational-database-into-a-data-warehouse/
 tags: [coursework, database, learn]
+metaDesc: "Study notes on turning an operational database into a data warehouse: identify facts and dimensions, draw a star schema, and compare OLTP with warehouses."
 ---
 
 <h2>The transformation process</h2>

@@ -5,6 +5,7 @@ date: '2013-06-17T09:15+11:00'
 originalUrl: http://blog.bguiz.com/post/53149110199/sass-in-5-minutes
 permalink: /post/53149110199/sass-in-5-minutes/
 tags: [html5, css, sass, blog]
+metaDesc: "A brief SASS overview for readers who already know CSS: SCSS versus SASS syntax, nesting, variables, mixins, functions, iteration and media queries."
 ---
 
 <p><a href="http://sass-lang.com/" title="SASS" target="_blank">SASS - syntactially awesome stylesheets</a> - is a meta-language that compiles to <a href="https://en.wikipedia.org/wiki/Cascading_Style_Sheets" title="CSS" target="_blank">CSS</a>, that has gained much popularity of late. Having learnt it recently, I thought to put together some material that would cover the breadth of the topic so as to codify my own knowledge of it. After all, <a href="http://ideas.time.com/2011/11/30/the-protege-effect/" title="The Protégé Effect" target="_blank">"while we teach, we learn."</a></p>

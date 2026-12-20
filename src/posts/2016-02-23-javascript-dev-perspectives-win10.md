@@ -3,6 +3,7 @@ title: Perspectives of a Javascript Developer of Windows 10 UWP
 date: '2016-02-23T20:32+11:00'
 comments: true
 tags: [windows, javascript, offline, cordova, conference]
+metaDesc: "Notes from a talk on building Windows 10 UWP apps with Javascript, covering WinJS, Cordova packaging and offline-first design."
 ---
 
 Not a Windows or a .NET developer of any flavour,

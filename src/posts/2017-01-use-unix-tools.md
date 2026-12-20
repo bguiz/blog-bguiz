@@ -3,6 +3,7 @@ title: Use UNIX tools
 date: '2017-01-26T21:07+11:00'
 tags: [bash, unix]
 socialImage: /images/posts/por-que-no-los-dos-page000009.png
+metaDesc: "Presents video2flipbook, a project built from UNIX tools that downloads a video, splits it into frames and assembles printable flip book pages."
 ---
 
 It has been a while since my last post...

@@ -3,6 +3,7 @@ title: Determining which project a file belongs to (NodeJs or Bower)
 date: '2015-02-02T20:18+11:00'
 comments: true
 tags: [nodejs, bower, path, file]
+metaDesc: "Introduces project-of-file, a small npm package that takes the path of a file and works out which NodeJs or Bower project it belongs to."
 ---
 
 Published a small, but hopefully useful, package to

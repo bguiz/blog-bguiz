@@ -3,6 +3,7 @@ title: Cheatsheet for NodeJs Open Source Project Stewardship
 date: '2015-03-31T20:05+11:00'
 comments: true
 tags: [oss, software, steward, maintainer, lint, test, coverage, nodejs, github, travis, coveralls, cheatsheet]
+metaDesc: "A one-page cheatsheet of the commands and config for NodeJs open source stewardship: JsHint, Jasmine, Istanbul, YUIDoc, Travis and Coveralls."
 ---
 
 This cheat sheet assembles all of the instructions from

@@ -3,6 +3,7 @@ title: Cross Browser Web Development
 date: '2014-11-02T09:02+11:00'
 comments: true
 tags: [crossbrowser, html, javascript, css]
+metaDesc: "An overview of techniques for making web pages look and behave the same across browsers and devices, with links to further resources."
 ---
 
 When Sun first released Java, its tagline was "write once, run everywhere."

@@ -5,6 +5,7 @@ date: '2013-08-05T09:16+11:00'
 originalUrl: http://blog.bguiz.com/post/57373805814/accessors-vs-dirty-checking-in-javascript-frameworks
 permalink: /post/57373805814/accessors-vs-dirty-checking-in-javascript-frameworks/
 tags: [javascript, angularjs, emberjs, backbonejs, dirty checking, accessors, comparison, single page app, melbjs, blog]
+metaDesc: "Compares AngularJS dirty checking with the accessor approach of EmberJS and BackboneJS, and what it means when choosing a single page app framework."
 ---
 
 <p>One of the many ways in which EmberJS, AngularJS, and BackboneJS differ is in how they treat their models. AngularJS uses dirty checking on Plain Old Javascript Objects (POJSO); whereas EmberJS and BackboneJS both use accessors (getters and setters) on wrapped objects.</p>
@@ -46,13 +47,15 @@ myBook.attributes.title = 'Qryq - Stop RESTing and use queues instead'; //does N
 <p>Being able to define a property as being computed from a number of others is a particularly nifty feature of EmbersJS, and made possible because of its use of accessors. <sup>2</sup></p>
 <pre><code>App.Person = Ember.Object.extend({
 
-    bmi: function() {
+```javascript
+bmi: function() {
 
-        var height = this.get('height');
+    var height = this.get('height');
 
-        return this.get('weight') / height / height;
+    return this.get('weight') / height / height;
 
-    }.property('weight', 'height')
+}.property('weight', 'height')
+```
 
 });
 

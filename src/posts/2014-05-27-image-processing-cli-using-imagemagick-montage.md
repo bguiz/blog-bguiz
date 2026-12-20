@@ -5,6 +5,7 @@ date: '2014-05-27T07:01+11:00'
 originalUrl: http://blog.bguiz.com/post/86931632540/image-processing-cli-using-imagemagick-montage
 permalink: /post/86931632540/image-processing-cli-using-imagemagick-montage/
 tags: [imagemagick, gimpfu, gimp, montage, cli, image, image manipulation]
+metaDesc: "How to combine several images into one with a single ImageMagick montage command, after finding GIMP Python scripting too hairy for the job."
 ---
 
 <p>I was looking for a way to combine images together programmatically, and spent some time dabbling around in <a href="http://www.gimp.org/docs/python/" target="_blank"><code>gimpfu</code> python land</a> without getting very far at all.</p>

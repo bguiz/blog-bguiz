@@ -5,6 +5,7 @@ date: '2013-03-07T12:30+11:00'
 originalUrl: http://blog.bguiz.com/post/44749485994/new-haskell-basics-tutorials-available-on-fpcomplete
 permalink: /post/44749485994/new-haskell-basics-tutorials-available-on-fpcomplete/
 tags: [haskell, beginner, tutorial, functional programming]
+metaDesc: "Announcing the author’s Haskell Basics tutorials on FPComplete’s School of Haskell, covering arithmetic, Boolean logic, functions and conditionals."
 ---
 
 <p>I have begun creating a series of tutorials, targeted at people new to Haskell, but not necessarily new to programming.</p>

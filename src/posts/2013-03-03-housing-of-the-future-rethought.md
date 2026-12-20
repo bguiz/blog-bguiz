@@ -5,6 +5,7 @@ date: '2013-03-03T01:31+11:00'
 originalUrl: http://blog.bguiz.com/post/44370060849/housing-of-the-future-rethought
 permalink: /post/44370060849/housing-of-the-future-rethought/
 tags: [collabcons, sustainability]
+metaDesc: "A look at Arup’s design for future high-density housing, which rethinks apartment blocks rather than stacking compact versions of ordinary houses."
 ---
 
 <p>High density housing has already become the norm in most large cities nowadays. What we have done though, is take the same things that we have been doing with regular houses, made them more compact, and stacked them on top of each other. That is what the majority of today&#8217;s apartment blocks really are.</p>

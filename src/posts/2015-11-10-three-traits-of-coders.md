@@ -3,6 +3,7 @@ title: The 3 Traits of Coders
 date: '2015-11-10T20:22+11:00'
 comments: true
 tags: [software, philosophy]
+metaDesc: "Three traits of coders, copy-pasta, easily-excitable and restrained, and how they shape the software people write and how teams work."
 ---
 
 ## Asking about coding skill

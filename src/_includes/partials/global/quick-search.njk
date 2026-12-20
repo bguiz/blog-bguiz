@@ -1,6 +1,5 @@
-<form id="quick-search" action="/search/" method="GET">
-  <div>
-    <input type="text" id="q" name="q" value="" placeholder="🔍…">
-    <input type="hidden" id="from" name="from" value="{{ page.url }}">
-  </div>
+<form id="quick-search" class="quick-search" action="/search/" method="GET" role="search">
+  <label class="visually-hidden" for="q">Search posts</label>
+  <input type="search" id="q" name="q" value="" placeholder="🔍 search…" autocomplete="off">
+  <input type="hidden" id="from" name="from" value="{{ page.url }}">
 </form>

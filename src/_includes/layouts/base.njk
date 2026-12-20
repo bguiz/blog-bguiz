@@ -30,6 +30,13 @@
       });
     }
   </script>
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" async defer></script>
+  <script>
+    // Netlify Identity is only needed to finish CMS invite, recovery and confirmation links
+    if (/(?:invite|recovery|confirmation|email_change)_token=/.test(window.location.hash)) {
+      var identityScript = document.createElement('script');
+      identityScript.src = 'https://identity.netlify.com/v1/netlify-identity-widget.js';
+      document.body.appendChild(identityScript);
+    }
+  </script>
 </body>
 </html>

@@ -3,6 +3,7 @@ title: Async Ascendance in Javascript
 date: '2016-01-04T18:36+11:00'
 comments: true
 tags: [javascript, async]
+metaDesc: "An overview of asynchronous Javascript, from callback functions and promises to generator functions with yield and async/await."
 ---
 
 ## What & Why Asynchronous?

@@ -11,7 +11,7 @@ In June, I gave a talk[^abcsg-2026-06-talk]
 at [Agentic Builders Collective Singapore](https://www.agenticbuilders.sg/)
 about a planning workflow for building software with generative AI.
 In a nutshell, it combines the grill-with-docs agent skill by [Matt Pocock](https://www.linkedin.com/in/mapocock/)
-with the shaping approach from [Ryan Singer](https://www.linkedin.com/in/feltpresence/),
+with the shaping agent skills from [Ryan Singer](https://www.linkedin.com/in/feltpresence/),
 and runs them in a highly customised way.
 The result is a PRD[^prd] plus an implementation plan.
 Feed those into an AI harness (OpenCode, Pi, Codex, Claude Code, …) and you get production-grade software.
@@ -122,7 +122,7 @@ Those problems don't show up in prototypes, and no fifteen-minute interview will
 That is why the two grades are **distinct**.
 The prototype tells you *what* to build.
 Now planning can start from evidence instead of imagination or guesswork.
-You know where the sharp edges are (because you've already cut yourself on them).
+As you've already cut yourself on them, you know where the sharp edges are.
 
 Prototype to learn.
 Then plan and build for production.

@@ -5,6 +5,7 @@ date: '2010-04-12T12:57+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/12/java-socket-programming-intro/
 permalink: /2010/04/12/java-socket-programming-intro/
 tags: [code, java, learn, sockets]
+metaDesc: "A short introduction to Java socket programming, building a simple client and server class that communicate with each other on localhost."
 ---
 
 <p>Here is a quick introduction to socket programming in Java &#8211; using a simple demonstration of client-server communication. For the purposes of the demonstration, both the client and the server will be on the same physical machine (&#8220;localhost&#8221;). However, this can be easily changed later on.</p>
@@ -14,10 +15,12 @@ tags: [code, java, learn, sockets]
 <pre class="brush: java; title: ; notranslate" title="">
     private int DEFAULT_PORT = 9999;
 
-    public static void main(String[] args) {
-        SocketsDemoServer server = new SocketsDemoServer();
-        server.serverLoop();
-    }
+```java
+public static void main(String[] args) {
+    SocketsDemoServer server = new SocketsDemoServer();
+    server.serverLoop();
+}
+```
 </pre>
 <p>Create the server loop method that does all the heavy lifting in this class. Now, we simply define the objects that will be used as local variables and create an infinite while loop.</p>
 <pre class="brush: java; title: ; notranslate" title="">

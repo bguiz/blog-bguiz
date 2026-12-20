@@ -3,6 +3,7 @@ title: AngularJs vs EmberJs - A Comparison
 date: '2014-11-08T11:03+11:00'
 comments: true
 tags: [angularjs, emberjs, javascript]
+metaDesc: "A short book-length comparison of AngularJs and EmberJs, built from prototype apps, to help you choose a single page application framework."
 ---
 
 So you want to build a single page web application (SPA),

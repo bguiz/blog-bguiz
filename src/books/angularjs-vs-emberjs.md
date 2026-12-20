@@ -4,6 +4,7 @@ date: '2014-05-13T23:27+11:00'
 description: A guide to choosing a single-page application framework
 tags: [javascript, angularjs, emberjs]
 socialImage: http://angularjs-emberjs-compare.bguiz.com/images/angularjs-emberjs.png
+metaDesc: "A 2014 book comparing AngularJs and EmberJs to help choose a front end framework; free to read online, though its code samples are now dated."
 ---
 
 This book is a comparison of the two leading/ popular Javascript front end frameworks

@@ -4,6 +4,7 @@ date: '2015-04-09T22:28+11:00'
 comments: true
 draft: true
 tags: [thesis, kids, teach, programming, school, syllabus]
+metaDesc: "Draft template for a variables activity for kids learning to code: learning outcome, analogies such as a labelled box, techniques and activities."
 ---
 
 ## Learning Outcome

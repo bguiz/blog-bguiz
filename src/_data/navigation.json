@@ -18,7 +18,7 @@
     },
     {
       "id": "presentations",
-      "text": "Presentations",
+      "text": "Decks",
       "url": "/presentations",
       "external": false,
       "desc": "All Presentations",
@@ -30,12 +30,11 @@
       "url": "/books",
       "external": false,
       "desc": "All Books",
-      "icon": "books",
-      "break": true
+      "icon": "books"
     },
     {
       "id": "youtube",
-      "text": "",
+      "text": "yt",
       "url": "https://www.youtube.com/@devRelRel?sub_confirmation=1",
       "external": true,
       "desc": "Hands-on DevRel on youtube",
@@ -43,7 +42,7 @@
     },
     {
       "id": "github",
-      "text": "",
+      "text": "gh",
       "url": "https://github.com/bguiz",
       "external": true,
       "desc": "Brendan Graetz on github",
@@ -51,7 +50,7 @@
     },
     {
       "id": "twitter",
-      "text": "",
+      "text": "x",
       "url": "https://x.com/intent/user?screen_name=bguiz",
       "external": true,
       "desc": "Brendan Graetz on Twitter",
@@ -59,7 +58,7 @@
     },
     {
       "id": "linkedin",
-      "text": "",
+      "text": "li",
       "url": "http://linkedin.com/in/brendangraetz/",
       "external": true,
       "desc": "Brendan Graetz on LinkedIn",
@@ -67,7 +66,7 @@
     },
     {
       "id": "stackoverflow",
-      "text": "",
+      "text": "so",
       "url": "http://stackoverflow.com/users/194982/bguiz",
       "external": true,
       "desc": "Brendan Graetz on stackoverflow",

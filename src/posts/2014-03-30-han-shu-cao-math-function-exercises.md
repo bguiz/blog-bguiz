@@ -5,6 +5,7 @@ date: '2014-03-30T11:01+11:00'
 originalUrl: http://blog.bguiz.com/post/81125298288/han-shu-cao-math-function-exercises
 permalink: /post/81125298288/han-shu-cao-math-function-exercises/
 tags: [math, gif]
+metaDesc: "A GIF of the Hán Shù Cāo math function exercises, a dance that shows what the plots of common math functions look like, plus two variant GIFs."
 ---
 
 <p>Ever struggle to remember what the plots for common math functions look like - well, I have got just the GIF for you!</p>

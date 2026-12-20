@@ -5,6 +5,7 @@ date: '2013-04-12T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/47704747222/til-supercavitation-and-sonoluminescence
 permalink: /post/47704747222/til-supercavitation-and-sonoluminescence/
 tags: [science, comics, til]
+metaDesc: "A short TIL on supercavitation and sonoluminescence, with Wikipedia definitions and a comic about the mantis shrimp, an animal that produces both effects."
 ---
 
 <p class="panel"><a href="http://en.wikipedia.org/wiki/Supercavitation" title="Supercaviation" target="_blank"><span>Supercavitation</span></a></p>

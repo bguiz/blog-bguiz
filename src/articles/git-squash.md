@@ -3,11 +3,14 @@ title: Squashing Multiple Git Commits
 date: '2014-08-08T20:47+11:00'
 comments: true
 tags: [git, github, commandline]
+metaDesc: "Two ways to squash multiple Git commits into one: interactive rebase with git rebase -i, and git reset --soft followed by a fresh commit."
 ---
 
 ## Using `rebase`
 
-    git rebase -i HEAD~5
+```bash
+git rebase -i HEAD~5
+```
 
 If you want to squash the last five commits.
 
@@ -17,8 +20,10 @@ and then save the commit message.
 
 ## Alternative, using `reset --soft`
 
-    git reset --soft HEAD~5
-    git commit -a
+```bash
+git reset --soft HEAD~5
+git commit -a
+```
 
 `git reset` sets you back to a particular revision,
 in this case 5 commits ago,
@@ -39,7 +44,9 @@ If you have been working locally, then all is good!
 If you have previously pushed this branch to a remote, then,
 when you do your next push:
 
-    git push --force origin master
+```bash
+git push --force origin master
+```
 
 The `--force` option is necessary, because you are telling git to overwrite the existing commits that are there.
 

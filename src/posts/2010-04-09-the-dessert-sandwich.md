@@ -5,6 +5,7 @@ date: '2010-04-09T07:51+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/09/the-dessert-sandwich/
 permalink: /2010/04/09/the-dessert-sandwich/
 tags: [recipe]
+metaDesc: "A quick recipe for a dessert sandwich made from frozen bread, Nutella, thick custard and chocolate ice cream, and how it came about."
 ---
 
 <p>Ingredients:</p>

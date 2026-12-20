@@ -4,6 +4,7 @@ date: '2014-09-04T21:36+11:00'
 updated: 2014-09-13 11:59
 comments: true
 tags: [javascript, microfinance, tutorial, beginner]
+metaDesc: "A fifteen-minute beginner’s crash course in functional Javascript, applied to Kiva’s microcredit lending data for a worthwhile cause."
 ---
 
 This post will take you through, in about fifteen minutes,
@@ -69,8 +70,10 @@ and enter the following two lines of code:
 
 
 
-    var txt = document.querySelector('pre').innerHTML;
-    var json = JSON.parse(txt);
+```javascript
+var txt = document.querySelector('pre').innerHTML;
+var json = JSON.parse(txt);
+```
 
 The first line finds where Chrome has put the JSON into the web page,
 and extracts it, putting it into a variable named `txt`.
@@ -90,8 +93,10 @@ and Chrome prints out a summary of the object.
 
 
 
-    json;
-    > Object {paging: Object, partners: Array[341]}
+```javascript
+json;
+> Object {paging: Object, partners: Array[341]}
+```
 
 This means that the `json` object contains two child properties,
 `paging`, and `partners`.
@@ -101,8 +106,10 @@ in this case `json` dot `partners`:
 
 
 
-    json.partners;
-    > Array[341]
+```javascript
+json.partners;
+> Array[341]
+```
 
 This partners array contains information about **all** of the Kiva partners.
 This is not very helpful though, as none of us have the time to look through over 300 items.
@@ -113,8 +120,10 @@ in this case `json.partners` open square bracket `0` close square bracket.
 
 
 
-    json.partners[0]
-    > Object {id: 1, name: "East Africa Beta", status: "closed", rating: "0.0", due_diligence_type: "Full"…}
+```javascript
+json.partners[0]
+> Object {id: 1, name: "East Africa Beta", status: "closed", rating: "0.0", due_diligence_type: "Full"…}
+```
 
 Note that the index of the first element of the array is zero.
 Arrays in most programming languages, Javascript included, start at zero, not one.
@@ -122,10 +131,12 @@ Similarly, the last index of the array is its length **minus one**:
 
 
 
-    json.partners.length
-    > 341
-    json.partners[340]
-    > Object {id: 417, name: "Emerging Cooking Solutions Zambia ltd", status: "active", rating: "Not Rated", due_diligence_type: "Experimental"…}
+```javascript
+json.partners.length
+> 341
+json.partners[340]
+> Object {id: 417, name: "Emerging Cooking Solutions Zambia ltd", status: "active", rating: "Not Rated", due_diligence_type: "Experimental"…}
+```
 
 In the first command, we use dot notation to query the `length` property of `json.partners`.
 In the second command, we use square bracket notation to query the last element of the `json.partners`.
@@ -149,8 +160,10 @@ Test that your browser is good enough by entering the following command:
 
 
 
-    Array.prototype.filter
-    > function filter() { [native code] }
+```javascript
+Array.prototype.filter
+> function filter() { [native code] }
+```
 
 If your output is different, for example, if it is `null` or `undefined`,
 then you will need to get [a better browser](https://www.google.com/chrome/browser/),
@@ -195,8 +208,10 @@ so let us just inspect the first partner on the full list:
 
 
 
-    json.partners[0]
-    > Object {id: 1, name: "East Africa Beta", status: "closed", rating: "0.0", due_diligence_type: "Full"…}
+```javascript
+json.partners[0]
+> Object {id: 1, name: "East Africa Beta", status: "closed", rating: "0.0", due_diligence_type: "Full"…}
+```
 
 In Chrome, if you click on the small triangle next to the output,
 the object will expand to show all of its properties.
@@ -206,18 +221,22 @@ Without any filters, we have 341 partners.
 
 
 
-    json.partners;
-    > Array[341]
+```javascript
+json.partners;
+> Array[341]
+```
 
 Next we add a filter so that only active partners are included,
 and now we are down to 253 partners:
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active';
-    });
-    > Array[253]
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active';
+});
+> Array[253]
+```
 
 That list is still too big, so let us narrow it down further.
 
@@ -225,10 +244,12 @@ We inspect the first object by repeating the previous query and adding `[0]` to 
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active';
-    })[0];
-    > Object {id: 9, name: "KREDIT Ltd.", status: "active", rating: "4.5", due_diligence_type: "Full"…}
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active';
+})[0];
+> Object {id: 9, name: "KREDIT Ltd.", status: "active", rating: "4.5", due_diligence_type: "Full"…}
+```
 
 Expand the object, and we now see a new property,
 which was not present on the closed partner we looked at earlier - `profitability`.
@@ -241,11 +262,13 @@ Here we add a second condition, that a partner's profitability must be at least 
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active' &&
-            partner.profitability > 0.1;
-    });
-    > Array[110]
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active' &&
+        partner.profitability > 0.1;
+});
+> Array[110]
+```
 
 Now let us inspect the first element in the array output above.
 There is one more property that we want to filter partners on,
@@ -256,11 +279,13 @@ Following the steps above, we might be tempted to do the following:
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active' &&
-            partner.profitability > 0.1 &&
-            partner.rating > 3.5;
-    });
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active' &&
+        partner.profitability > 0.1 &&
+        partner.rating > 3.5;
+});
+```
 
 However, this can lead to incorrect results, as the JSON returned by Kiva
 returns the value of `rating` as a string (text) instead of a number.
@@ -269,12 +294,14 @@ In Javascript, we do this using `parseFloat`:
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active' &&
-            partner.profitability > 0.1 &&
-            parseFloat(partner.rating, 10) > 3.5;
-    });
-    > Array[24]
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active' &&
+        partner.profitability > 0.1 &&
+        parseFloat(partner.rating, 10) > 3.5;
+});
+> Array[24]
+```
 
 Based on our filters alone, we have narrowed down our total number of partners from 341 to just 24!
 
@@ -303,12 +330,14 @@ Applying this to our Kiva dataset, we do:
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active' && partner.profitability > 0.1 && parseFloat(partner.rating, 10) > 3.5;
-    }).sort(function(p1, p2) {
-        return p2.profitability - p1.profitability;
-    });
-    > Array[24]
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active' && partner.profitability > 0.1 && parseFloat(partner.rating, 10) > 3.5;
+}).sort(function(p1, p2) {
+    return p2.profitability - p1.profitability;
+});
+> Array[24]
+```
 
 By subtracting the profitability of the second partner from the first partner another,
 we always get a negative number when the first partner's profitability is higher,
@@ -330,14 +359,16 @@ to get the top ten, we simply have to select the partners whose indices are zero
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active' && partner.profitability > 0.1 && parseFloat(partner.rating, 10) > 3.5;
-    }).sort(function(p1, p2) {
-        return p2.profitability - p1.profitability;
-    }).filter(function(partner, idx) {
-        return idx < 10;
-    });
-    > Array[10]
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active' && partner.profitability > 0.1 && parseFloat(partner.rating, 10) > 3.5;
+}).sort(function(p1, p2) {
+    return p2.profitability - p1.profitability;
+}).filter(function(partner, idx) {
+    return idx < 10;
+});
+> Array[10]
+```
 
 In fact, this was the motivation for sorting the array in the previous step.
 I was a little sneaky by leaving that out until now,
@@ -392,16 +423,18 @@ Applying this to our Kiva dataset, we do:
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active' && partner.profitability > 0.1 && parseFloat(partner.rating, 10) > 3.5;
-    }).sort(function(p1, p2) {
-        return p2.profitability - p1.profitability;
-    }).filter(function(partner, idx) {
-        return idx < 10;
-    }).map(function(partner) {
-        return 'http://www.kiva.org/partners/'+partner.id;
-    });
-    > Array[10]
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active' && partner.profitability > 0.1 && parseFloat(partner.rating, 10) > 3.5;
+}).sort(function(p1, p2) {
+    return p2.profitability - p1.profitability;
+}).filter(function(partner, idx) {
+    return idx < 10;
+}).map(function(partner) {
+    return 'http://www.kiva.org/partners/'+partner.id;
+});
+> Array[10]
+```
 
 If you click on the triangle next to the output array,
 Chrome expands it, and since it recognises the strings as URLs,
@@ -423,17 +456,19 @@ and the sort function.
 
 
 
-    json.partners.filter(function(partner) {
-        return partner.status === 'active' &&
-            partner.due_diligence_type === "Full" &&
-            parseFloat(partner.rating, 10) > 4.0;
-    }).sort(function(p1, p2) {
-        return p1.default_rate - p2.default_rate;
-    }).filter(function(partner, idx) {
-        return idx < 10;
-    }).map(function(partner) {
-        return 'http://www.kiva.org/partners/'+partner.id;
-    });
+```javascript
+json.partners.filter(function(partner) {
+    return partner.status === 'active' &&
+        partner.due_diligence_type === "Full" &&
+        parseFloat(partner.rating, 10) > 4.0;
+}).sort(function(p1, p2) {
+    return p1.default_rate - p2.default_rate;
+}).filter(function(partner, idx) {
+    return idx < 10;
+}).map(function(partner) {
+    return 'http://www.kiva.org/partners/'+partner.id;
+});
+```
 
 The second filter function is not really necessary any more,
 as the total number of partners that match the more stringent criteria is now less than ten anyway.

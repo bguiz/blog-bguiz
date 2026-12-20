@@ -5,6 +5,7 @@ date: '2013-12-13T08:01+11:00'
 originalUrl: http://blog.bguiz.com/post/69868424539/introducing-qryq-server
 permalink: /post/69868424539/introducing-qryq-server/
 tags: [javascript, nodejs, qryq, expressjs, scaffold, blog]
+metaDesc: "Introduces qryq server, a template server that exposes a single API endpoint where clients send a queue of dependent API calls, built on qryq."
 ---
 
 <p>I have given <a href="http://bguiz.github.io/qryq/" target="_blank">talks on qryq a few times now</a>, and,

@@ -5,6 +5,7 @@ date: '2014-04-10T07:01+11:00'
 originalUrl: http://blog.bguiz.com/post/82223943673/modernizr-command-line-interface
 permalink: /post/82223943673/modernizr-command-line-interface/
 tags: [modernizr, nodejs, cli, blog]
+metaDesc: "How to generate a custom Modernizr build from the command line, so production users download only the feature detection tests they actually need."
 ---
 
 <p>Modernizr is an an excellent library used for client-side feature detection.</p>

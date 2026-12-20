@@ -5,6 +5,7 @@ date: '2013-02-28T01:55+11:00'
 originalUrl: http://blog.bguiz.com/post/44141355158/3d-scanning-printing-make-all-the-things
 permalink: /post/44141355158/3d-scanning-printing-make-all-the-things/
 tags: [3dprinting, 3dscanning, tech, kinect]
+metaDesc: "How 3D scanning and 3D printing together could let anyone copy physical objects, and what current limits in detail and interior surfaces still stand in the way."
 ---
 
 <p><img alt="3D printing? Make ALL the things!" src="http://cdn.memegenerator.net/instances/400x/34813887.jpg"/></p>

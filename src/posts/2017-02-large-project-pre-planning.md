@@ -3,6 +3,7 @@ title: Large project pre-planning
 date: '2017-02-09T22:58+11:00'
 tags: [api, architecture, estimate, agile]
 socialImage: /images/posts/large-pre-project-planning.png
+metaDesc: "Lessons from pre-planning one very large project made of four: finding common parts early, using a simple tool, scripting exports and validating."
 ---
 
 At the moment,

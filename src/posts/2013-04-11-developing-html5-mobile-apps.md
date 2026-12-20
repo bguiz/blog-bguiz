@@ -5,6 +5,7 @@ date: '2013-04-11T01:31+11:00'
 originalUrl: http://blog.bguiz.com/post/47624045876/developing-html5-mobile-apps
 permalink: /post/47624045876/developing-html5-mobile-apps/
 tags: [blog, html5, phonegap, javascript]
+metaDesc: "Links two articles on building HTML5 mobile apps with PhoneGap: the development workflow and tooling, and ways to improve runtime performance and UX."
 ---
 
 <p>These articles regarding what the considerations are in developing a mobile app using HTML5, and the specific in developing them.</p>

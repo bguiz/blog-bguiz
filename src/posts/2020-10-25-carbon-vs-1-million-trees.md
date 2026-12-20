@@ -3,6 +3,7 @@ title: 'Carbon versus One Million Trees'
 date: '2020-10-25T20:32:00+08:00'
 tags: [eco, trees]
 socialImage: https://i.imgur.com/1QG5Onl.jpg
+metaDesc: "Planting three trees in Singapore’s One Million Trees movement, and how trees, mangroves and carbon sequestration fit into the climate picture."
 ---
 
 I planted **3 trees!**

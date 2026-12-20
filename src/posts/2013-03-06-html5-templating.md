@@ -5,6 +5,7 @@ date: '2013-03-06T01:30+11:00'
 originalUrl: http://blog.bguiz.com/post/44628387693/html5-templating
 permalink: /post/44628387693/html5-templating/
 tags: [html5, template, ember, handlebars, webcomponents]
+metaDesc: "An overview of the HTML5 template tag and how it compares with older client-side templating methods such as offscreen DOM and overloaded script tags."
 ---
 
 <p>Amongst HTML5&#8217;s new offerings is the &lt;template&gt; tag, and associated API.</p>

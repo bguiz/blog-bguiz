@@ -5,6 +5,7 @@ date: '2014-06-14T11:46+11:00'
 originalUrl: http://blog.bguiz.com/post/88719320815/broccoli-sprite-released
 permalink: /post/88719320815/broccoli-sprite-released/
 tags: [broccolijs, nodejs, javascript, release, blog, css, sprite, broccoli sprite, ember cli]
+metaDesc: "Releases broccoli-sprite, a BroccoliJs plugin that builds CSS image sprites, written after broccoli-compass would not work for the author."
 ---
 
 <p><a href="https://github.com/bguiz/broccoli-sprite" target="_blank"><img src="https://nodei.co/npm/broccoli-sprite.png?compact=true" alt="NPM"/></a></p>

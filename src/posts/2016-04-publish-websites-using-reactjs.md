@@ -3,6 +3,7 @@ title: Publish websites using ReactJs
 date: '2016-04-18T21:07+11:00'
 tags: [reactjs, static site generation, javascript, nodejs, webpack]
 socialImage: /presentations/publish-websites-reactjs/img/publish-websites-reactjs-orly-book-cover.png
+metaDesc: "Use ReactJs to render static, isomorphic websites with reactpub, and publish them through Travis, webpack and GitHub Pages."
 ---
 
 tl;dr= Use ReactJs to publish static + isomorphic websites

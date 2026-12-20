@@ -4,6 +4,7 @@ date: '2015-04-19T08:16+11:00'
 comments: true
 draft: true
 tags: [kids, teach, programming, school, syllabus, activity, design, montessori]
+metaDesc: "How activities for teaching kids to code are designed: slowing down and simplifying, Montessori teaching methods, and gamification."
 ---
 
 ## Approach

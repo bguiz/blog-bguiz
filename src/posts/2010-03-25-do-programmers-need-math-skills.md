@@ -5,6 +5,7 @@ date: '2010-03-25T08:26+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/03/25/do-programmers-need-math-skills/
 permalink: /2010/03/25/do-programmers-need-math-skills/
 tags: [news]
+metaDesc: "A short reaction to Alan Skorkin’s argument that math skills make great developers, and why logical thinking may matter more for most programming work."
 ---
 
 <p>Alan Skorkin writes about why he thinks <a title="You Don’t Need Math Skills To Be A Good Developer But You Do Need Them To Be A Great One" href="https://bit.ly/ciKlbF" target="_blank">mathematical skills are necessary to be a good developer</a>.</p>

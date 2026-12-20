@@ -3,6 +3,7 @@ title: Designing a RESTful API
 date: '2014-12-14T09:25+11:00'
 comments: true
 tags: [REST, API, HTTP]
+metaDesc: "How to design a RESTful API: the anatomy of an HTTP request, and why organising your endpoints around resources makes the design easier."
 ---
 
 ## Anatomy of a HTTP request

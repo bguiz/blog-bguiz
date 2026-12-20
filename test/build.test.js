@@ -63,7 +63,7 @@ test('generated pages, search, feed, admin and presentations remain available', 
   assert.ok(highlighted.querySelector('pre code .highlight-line .token'));
   for (const [file, paragraphs, codeBlocks] of [
     ['post/53149110199/sass-in-5-minutes/index.html', 51, 18],
-    ['post/57373805814/accessors-vs-dirty-checking-in-javascript-frameworks/index.html', 60, 3],
+    ['post/57373805814/accessors-vs-dirty-checking-in-javascript-frameworks/index.html', 56, 4],
   ]) {
     const article = builtDocument(file).querySelector('main article');
     assert.equal(article.querySelectorAll('p').length, paragraphs);

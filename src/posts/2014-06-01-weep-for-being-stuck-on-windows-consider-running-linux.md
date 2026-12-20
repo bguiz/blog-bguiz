@@ -5,6 +5,7 @@ date: '2014-06-01T08:38+11:00'
 originalUrl: http://blog.bguiz.com/post/87480802430/weep-for-being-stuck-on-windows-consider-running-linux
 permalink: /post/87480802430/weep-for-being-stuck-on-windows-consider-running-linux/
 tags: [windows, linux, lol, cli]
+metaDesc: "A screenshot from documenting a Windows development environment setup, shared as a joke about the frustrations of developing on Windows instead of Linux."
 ---
 
 <p>So I was tasked with documenting how to set up a development environment in Windows.</p>

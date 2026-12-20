@@ -5,6 +5,7 @@ date: '2010-04-25T04:09+11:00'
 originalUrl: http://brendangraetz.wordpress.com/2010/04/25/from-the-reinvigorated-programmer-are-you-one-of-the-10-of-programmers-who-can-write-a-binary-search/
 permalink: /2010/04/25/from-the-reinvigorated-programmer-are-you-one-of-the-10-of-programmers-who-can-write-a-binary-search/
 tags: [algorithm, challenge, code, learn]
+metaDesc: "Mike Taylor’s coding challenge, based on Jon Bentley’s claim that only 10% of programmers can write a correct binary search, with the rules to try it yourself."
 ---
 
 <p><a title="The Reinvigorated Programmer" href="http://reprog.wordpress.com/about/" target="_blank">The Reinvigorated Programmer</a> (Mike Taylor) quotes from Jon Bentley’s 1986 classic Programming Pearls:</p>

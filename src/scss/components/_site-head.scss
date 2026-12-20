@@ -1,5 +1,15 @@
 .site-head {
+  &__inner {
+    gap: 0.25rem 1.25rem;
+
+    // Drop the nav below the name rather than squeezing both onto one line
+    @include media-query('md') {
+      flex-wrap: wrap;
+    }
+  }
+
   &__site-name {
+    white-space: nowrap;
     font-weight: 700;
     text-decoration: none;
     color: var(--color-text);

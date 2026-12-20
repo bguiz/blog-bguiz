@@ -5,6 +5,7 @@ date: '2014-03-03T08:03+11:00'
 originalUrl: http://blog.bguiz.com/post/78358336289/sass-star-rating-widget-improved
 permalink: /post/78358336289/sass-star-rating-widget-improved/
 tags: [sass, css, blog, html5]
+metaDesc: "A cleaner SASS star rating widget that improves on Hugo Giraudel’s write-up, needing less manual class setting, with a CodePen demo and gist."
 ---
 
 <p>I came across this interesting write up on a <a href="http://hugogiraudel.com/2014/02/24/star-rating-system-with-sass/" target="_blank">star rating system with SASS</a>.</p>

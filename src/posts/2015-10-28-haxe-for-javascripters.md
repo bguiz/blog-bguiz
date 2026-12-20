@@ -3,6 +3,7 @@ title: Haxe for Javascripters
 date: '2015-10-06T18:43+11:00'
 comments: true
 tags: [haxe, javascript, presentation, conference]
+metaDesc: "Summary and slides of a CampJS talk on Haxe for Javascript developers: compile-to-Javascript languages and running code on different devices."
 ---
 
 tl;dr= I'm giving a talk on

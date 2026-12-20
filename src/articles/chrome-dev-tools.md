@@ -3,6 +3,7 @@ title: Chrome Dev Tools
 date: '2015-01-22T20:18+11:00'
 comments: true
 tags: [chrome, tools, webdev]
+metaDesc: "A walkthrough of Chrome Dev Tools: the Elements, Console, Sources, Network, Timeline and Profiles panes, and how to use each for web development."
 ---
 
 ## Open chrome dev tools

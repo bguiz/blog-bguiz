@@ -3,6 +3,7 @@ title: Managing NodeJs Deployments in Multiple Environments
 date: '2017-01-29T12:48+11:00'
 tags: [nodejs, devops, config]
 socialImage: /images/posts/erun.png
+metaDesc: "How to manage NodeJs deployments across local, intermediate and production environments, covering NODE_ENV, configuration and the erun task runner."
 ---
 
 After managing an extremely large scale NodeJs deployment last year.

@@ -3,6 +3,7 @@ title: PostgreSql now both a relational and document database
 date: '2015-08-06T19:56+11:00'
 comments: true
 tags: [database, postgres, document, relational]
+metaDesc: "Why PostgreSQL’s JSON and JSONB types once forced all-or-nothing updates, and how Postgres became both a relational and a document database."
 ---
 
 Postgres 9.3 added support for new data types, JSON and JSONB; the latter of which is very similar to BSON used in MongoDb.

@@ -7,6 +7,7 @@ description: >
   Come along, let's all help Santa out!
 tags: [book, kids, fiction, eco, trees]
 socialImage: /images/books/santa-saves-the-north-pole.jpeg
+metaDesc: "A children’s book in which Santa discovers why the North Pole is melting and tries to stop it and save Christmas; includes a Tamil edition."
 ---
 
 தமிழ்:
